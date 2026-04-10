@@ -1,0 +1,582 @@
+================================================================================
+FINTECH LENDING SOLUTIONS PRIVATE LIMITED
+PERSONAL LOAN AGREEMENT
+[TEMPLATE – VERSION 4.1]
+================================================================================
+
+Template Reference  : FLS/CONT/PLA/2024/T-001
+Version             : 4.1
+Effective From      : 01 April 2024
+Document Owner      : Legal & Compliance Department
+Approved By         : Board of Directors (Resolution BRD/2024/034)
+Classification      : Internal Template – Restricted
+
+NOTE: This is a template document. All bracketed fields [FIELD NAME] must
+be populated with the specific borrower's and loan details prior to execution.
+================================================================================
+
+                           PERSONAL LOAN AGREEMENT
+
+This Personal Loan Agreement ("Agreement") is entered into on this
+[DATE] day of [MONTH], [YEAR] ("Execution Date"):
+
+BETWEEN
+
+FinTech Lending Solutions Private Limited, a company incorporated under the
+Companies Act, 2013, bearing Corporate Identification Number (CIN)
+U65191MH2018PTC312456, and registered as a Non-Banking Financial Company –
+Investment and Credit Company (NBFC-ICC) with the Reserve Bank of India
+(Certificate of Registration No. N-14.03678), having its registered office at
+[REGISTERED OFFICE ADDRESS], Mumbai, Maharashtra – 400001
+(hereinafter referred to as the "Lender", which expression shall, unless
+repugnant to the context or meaning thereof, include its successors and
+permitted assigns);
+
+AND
+
+[BORROWER FULL NAME], [Son/Daughter/Spouse] of [PARENT/SPOUSE NAME], aged
+[AGE] years, residing at [BORROWER CURRENT ADDRESS], holder of PAN
+[BORROWER PAN], Aadhaar Number [MASKED AADHAAR], and such other identity
+documents as verified through the KYC process completed on [KYC DATE]
+(hereinafter referred to as the "Borrower", which expression shall, unless
+repugnant to the context or meaning thereof, include their heirs, legal
+representatives, executors, administrators, and permitted assigns).
+
+The Lender and the Borrower are hereinafter collectively referred to as
+the "Parties" and individually as a "Party".
+
+================================================================================
+ARTICLE I: DEFINITIONS
+================================================================================
+
+1.1  In this Agreement, the following terms shall have the meanings ascribed
+     to them below, unless the context otherwise requires:
+
+     "Agreement" means this Personal Loan Agreement together with all Schedules,
+     Annexures, and the Key Fact Statement, as amended from time to time.
+
+     "Annual Percentage Rate" or "APR" means the total cost of the Loan to the
+     Borrower, expressed as an annual percentage rate on a reducing balance
+     basis, including interest, fees, and all other charges, as disclosed in
+     the Key Fact Statement.
+
+     "Business Day" means any day (other than a Saturday, Sunday, or a public
+     holiday) on which commercial banks are open for business in Mumbai,
+     Maharashtra.
+
+     "Cooling-Off Period" has the meaning ascribed to it in Article VI of this
+     Agreement.
+
+     "Default" has the meaning ascribed to it in Article VII of this Agreement.
+
+     "Disbursement Date" means the date on which the Loan Amount is credited
+     to the Borrower's Designated Bank Account.
+
+     "Designated Bank Account" means the bank account of the Borrower as
+     specified in Schedule I (Loan Particulars), and as verified by the
+     Lender through penny-drop or equivalent account validation.
+
+     "Due Date" means the date on which each Equated Monthly Instalment (EMI)
+     falls due for payment, as set out in the Repayment Schedule in Schedule I.
+
+     "EMI" or "Equated Monthly Instalment" means the fixed monthly instalment
+     payable by the Borrower comprising both principal repayment and interest,
+     as specified in Schedule I.
+
+     "Interest Rate" means the rate of interest applicable to the Loan, as
+     specified in Schedule I and the Key Fact Statement.
+
+     "Key Fact Statement" or "KFS" means the standardised document containing
+     the key terms and conditions of the Loan, provided to the Borrower prior
+     to the execution of this Agreement, forming Annexure A to this Agreement.
+
+     "Loan" means the personal loan facility extended by the Lender to the
+     Borrower under this Agreement.
+
+     "Loan Amount" means the principal sum disbursed by the Lender to the
+     Borrower as specified in Schedule I.
+
+     "Loan Tenure" means the period for which the Loan is extended, as
+     specified in Schedule I.
+
+     "NPA" means a Non-Performing Asset, being a Loan that has been
+     outstanding and overdue for a period exceeding ninety (90) days.
+
+     "Overdue Amount" means any EMI or part thereof that has not been paid by
+     the Borrower on or before the applicable Due Date.
+
+     "Penal Charges" means the additional charges levied on Overdue Amounts,
+     as specified in Schedule II (Schedule of Charges).
+
+     "Prepayment" means the repayment by the Borrower of all or part of the
+     outstanding principal of the Loan prior to the scheduled Loan Tenure.
+
+     "Processing Fee" means the upfront fee charged by the Lender for
+     processing the Loan application, as specified in the Key Fact Statement
+     and Schedule II.
+
+     "RBI" means the Reserve Bank of India.
+
+     "Sanction Letter" means the letter issued by the Lender to the Borrower
+     communicating the sanction of the Loan, including the sanctioned amount,
+     terms, and conditions.
+
+================================================================================
+ARTICLE II: LOAN TERMS
+================================================================================
+
+2.1  Loan Particulars
+
+     The Lender agrees to extend the Loan to the Borrower on the following
+     terms, as more fully described in Schedule I:
+
+     Loan Amount          :  Rs. [LOAN AMOUNT IN FIGURES]
+                             (Rupees [LOAN AMOUNT IN WORDS] only)
+     Loan Tenure          :  [TENURE] months
+     Interest Rate (p.a.) :  [RATE]% per annum (reducing balance basis)
+     Annual Percentage Rate:  [APR]% per annum
+     EMI Amount           :  Rs. [EMI AMOUNT]
+     First EMI Due Date   :  [DATE]
+     Processing Fee       :  Rs. [PROCESSING FEE] + applicable GST
+
+2.2  Disbursement
+
+     2.2.1  Subject to the satisfaction of all conditions precedent set out in
+            Clause 2.3, the Lender shall disburse the Loan Amount directly to
+            the Borrower's Designated Bank Account through NEFT/RTGS/IMPS, as
+            applicable.
+
+     2.2.2  In accordance with RBI Digital Lending Guidelines
+            (RBI/2022-23/111), the Loan Amount shall be disbursed solely to the
+            Borrower's own bank account. No disbursement shall be made to any
+            third party except as expressly consented to by the Borrower in
+            writing for purpose-linked disbursements.
+
+     2.2.3  The Processing Fee and applicable Goods and Services Tax (GST)
+            shall be deducted from the Loan Amount at the time of disbursement,
+            unless otherwise agreed in writing. The Borrower acknowledges that
+            the net disbursement may be lower than the Loan Amount by the
+            amount of such deductions, as disclosed in the Key Fact Statement.
+
+2.3  Conditions Precedent
+
+     2.3.1  The obligation of the Lender to disburse the Loan is subject to
+            the following conditions having been satisfied:
+
+            (a) Execution of this Agreement by the Borrower;
+            (b) Completion of KYC verification as required under the Lender's
+                Digital Lending Policy;
+            (c) Provision and verification of the Designated Bank Account;
+            (d) Submission and verification of income and employment
+                documentation as required by the Lender;
+            (e) Acknowledgement of receipt of the Key Fact Statement by the
+                Borrower through digitally recorded consent;
+            (f) Any other conditions specified in the Sanction Letter.
+
+2.4  Repayment
+
+     2.4.1  The Borrower shall repay the Loan through Equated Monthly
+            Instalments (EMIs) as set out in the Repayment Schedule in
+            Schedule I. EMIs shall be debited from the Borrower's Designated
+            Bank Account on each Due Date through National Automated Clearing
+            House (NACH) mandate or such other payment method as agreed
+            between the Parties.
+
+     2.4.2  The Borrower shall ensure that sufficient funds are available in
+            the Designated Bank Account on each Due Date. In the event of
+            failure of the NACH debit due to insufficient funds, the Lender
+            shall be entitled to levy applicable dishonour charges as specified
+            in Schedule II.
+
+     2.4.3  Payments received from the Borrower shall be applied in the
+            following order of priority:
+
+            (i)   Overdue Penal Charges;
+            (ii)  Overdue interest;
+            (iii) Overdue principal;
+            (iv)  Current month's interest;
+            (v)   Current month's principal.
+
+2.5  Prepayment
+
+     2.5.1  The Borrower shall have the right to make Prepayment of the Loan,
+            in whole or in part, at any time during the Loan Tenure.
+
+     2.5.2  For full prepayment (foreclosure), the Borrower shall pay:
+
+            (a) The outstanding principal as of the date of foreclosure;
+            (b) Interest accrued up to the date of foreclosure;
+            (c) Foreclosure charges (if applicable) as specified in Schedule II.
+
+     2.5.3  For partial prepayment, a minimum amount equivalent to one (1) EMI
+            shall apply unless otherwise agreed in the Sanction Letter.
+
+================================================================================
+ARTICLE III: INTEREST AND CHARGES
+================================================================================
+
+3.1  Rate of Interest
+
+     3.1.1  Interest shall accrue on the outstanding principal balance of the
+            Loan at the Interest Rate specified in Schedule I, calculated on a
+            monthly reducing balance basis.
+
+     3.1.2  The methodology for interest calculation is as follows:
+
+            Monthly Interest = (Outstanding Principal Balance x Annual
+            Interest Rate) / 12
+
+     3.1.3  The Interest Rate applicable to this Loan is fixed for the entire
+            Loan Tenure unless mutually agreed in writing. Any change in the
+            interest rate shall be communicated to the Borrower with a minimum
+            notice period of thirty (30) days.
+
+3.2  Processing Fee
+
+     3.2.1  A one-time, non-refundable Processing Fee shall be charged by the
+            Lender as specified in the Key Fact Statement and Schedule II.
+            The Processing Fee shall be deducted from the Loan Amount at
+            disbursement.
+
+     3.2.2  GST at the applicable rate shall be levied on the Processing Fee
+            and all other service charges.
+
+3.3  Late Payment and Penal Charges
+
+     3.3.1  In the event that any EMI or part thereof remains unpaid after the
+            applicable Due Date, Penal Charges shall be levied on the Overdue
+            Amount at the rate specified in Schedule II, in accordance with
+            RBI Circular RBI/2023-24/53 dated 18 August 2023.
+
+     3.3.2  Penal Charges shall:
+
+            (a) Not be capitalised – further interest shall not be charged on
+                Penal Charges;
+            (b) Apply only to the Overdue Amount and not on the entire
+                outstanding loan principal;
+            (c) Be clearly disclosed in the Key Fact Statement (Annexure A)
+                and Schedule II.
+
+     3.3.3  The current applicable Penal Charge rate is [PENAL CHARGE RATE]%
+            per month on the Overdue Amount (annualised: [PENAL CHARGE RATE x
+            12]% per annum), subject to the cap prescribed by the RBI.
+
+3.4  Key Fact Statement
+
+     3.4.1  The Key Fact Statement forming Annexure A to this Agreement has
+            been provided to the Borrower prior to the Execution Date and
+            constitutes an integral part of this Agreement.
+
+     3.4.2  The KFS contains the following information in a standardised format
+            prescribed by the RBI (Circular RBI/2023-24/86, dated 07 December
+            2023):
+
+            (a) All-inclusive Annual Percentage Rate (APR);
+            (b) Complete Schedule of Charges;
+            (c) Recovery agent details;
+            (d) Grievance redressal mechanism;
+            (e) Cooling-Off Period and cancellation process.
+
+     3.4.3  The Borrower acknowledges having received, read, and understood
+            the Key Fact Statement before executing this Agreement.
+
+================================================================================
+ARTICLE IV: BORROWER OBLIGATIONS AND REPRESENTATIONS
+================================================================================
+
+4.1  The Borrower hereby represents, warrants, and undertakes that:
+
+     (a) The Borrower is a citizen/resident of India, has attained the age of
+         majority, and is not legally incapacitated in any way;
+
+     (b) All information provided to the Lender in connection with the Loan
+         application, including personal, financial, and employment information,
+         is true, accurate, and complete in all material respects;
+
+     (c) The Borrower shall promptly notify the Lender of any material change
+         in circumstances, including change in employment, address, contact
+         details, or any financial distress that may affect the Borrower's
+         ability to repay the Loan;
+
+     (d) The Borrower shall not create any encumbrance or charge over assets
+         in a manner that would impair the Borrower's ability to repay the Loan;
+
+     (e) The Borrower shall use the Loan proceeds solely for the purpose
+         declared in the Loan application and shall not use the proceeds for
+         any speculative, illegal, or prohibited purpose;
+
+     (f) The Borrower authorises the Lender to access and use the Borrower's
+         credit information from Credit Information Companies (CICs) for
+         purposes of credit assessment and monitoring;
+
+     (g) The Borrower authorises the Lender to report the Borrower's credit
+         information (including repayment history and defaults) to all CICs
+         with which the Lender has membership.
+
+4.2  The Borrower shall maintain the NACH mandate/standing instruction for EMI
+     deduction throughout the Loan Tenure and shall not revoke the same without
+     arranging an alternative repayment mechanism acceptable to the Lender.
+
+================================================================================
+ARTICLE V: DEFAULT AND REMEDIES
+================================================================================
+
+5.1  Events of Default
+
+     5.1.1  Each of the following events shall constitute an "Event of Default":
+
+            (a) Non-payment of any EMI within thirty (30) days of the Due Date;
+
+            (b) The Loan remaining overdue for ninety (90) days or more (NPA
+                classification threshold as per RBI prudential norms);
+
+            (c) Any representation, warranty, or statement made by the Borrower
+                being found to be materially false, incorrect, or misleading;
+
+            (d) Initiation of any insolvency or bankruptcy proceedings against
+                the Borrower, or the Borrower becoming insolvent;
+
+            (e) The Borrower being convicted of any criminal offence involving
+                fraud, dishonesty, or moral turpitude;
+
+            (f) Occurrence of any event that, in the Lender's reasonable
+                judgement, materially and adversely affects the Borrower's
+                ability to repay the Loan.
+
+5.2  Consequences of Default
+
+     5.2.1  Upon occurrence of an Event of Default, the Lender shall be
+            entitled to:
+
+            (a) Declare the entire outstanding principal, accrued interest,
+                and all other amounts due under this Agreement to be
+                immediately due and payable;
+
+            (b) Take such steps as may be necessary or appropriate to recover
+                the outstanding amounts, including engaging recovery agents;
+
+            (c) Report the default to all CICs in accordance with applicable
+                regulations;
+
+            (d) Initiate legal proceedings for recovery of the outstanding
+                dues.
+
+5.3  NPA Classification and Recovery
+
+     5.3.1  The Loan shall be classified as a Non-Performing Asset (NPA) in
+            accordance with RBI prudential norms if the Overdue Amount remains
+            unpaid for a period exceeding ninety (90) days from the Due Date.
+
+     5.3.2  All recovery and collection activities shall be conducted in
+            accordance with the Lender's Fair Practices Code and the RBI
+            guidelines on fair practices for loan recovery, including contact
+            hours and prohibited conduct as set out in the Lender's Recovery
+            Policy.
+
+================================================================================
+ARTICLE VI: COOLING-OFF PERIOD AND CANCELLATION
+================================================================================
+
+6.1  Right of Cancellation
+
+     6.1.1  The Borrower has the right to cancel this Loan within three (3)
+            calendar days from the Disbursement Date ("Cooling-Off Period"),
+            without incurring any penalty, prepayment charge, or forfeiture of
+            fees, in accordance with RBI Digital Lending Guidelines
+            (RBI/2022-23/111).
+
+     6.1.2  The Cooling-Off Period commences from the date and time the Loan
+            Amount is credited to the Borrower's Designated Bank Account.
+
+6.2  Exercise of Cancellation
+
+     6.2.1  To exercise the cancellation right, the Borrower must notify the
+            Lender during the Cooling-Off Period through any of the following:
+
+            (a) In-app cancellation request via the Lender's digital platform;
+            (b) Email to: cancellations@fintechlending.in;
+            (c) Customer Care Helpline: 1800-XXX-XXXX;
+            (d) Written communication to the Lender's Nodal Officer.
+
+6.3  Refund of Amounts
+
+     6.3.1  Upon exercising the cancellation right, the Borrower shall repay
+            the principal Loan Amount together with interest for the period
+            from the Disbursement Date to the date of repayment.
+
+     6.3.2  No other charge or penalty shall be levied except for interest
+            accrued and any disclosed third-party costs already incurred.
+
+     6.3.3  Any amounts paid by the Borrower to the Lender (other than interest
+            and disclosed third-party costs) shall be refunded by the Lender
+            within five (5) Business Days of receipt of the cancellation
+            request and repayment of the outstanding amount.
+
+================================================================================
+ARTICLE VII: DISPUTE RESOLUTION
+================================================================================
+
+7.1  Internal Grievance Redressal
+
+     7.1.1  Any dispute, complaint, or grievance relating to this Agreement or
+            the Loan shall first be raised with the Lender's customer service
+            team through the channels specified in the Key Fact Statement.
+
+     7.1.2  The Lender shall endeavour to resolve all complaints within fifteen
+            (15) Business Days of receipt.
+
+7.2  RBI Ombudsman
+
+     7.2.1  If the Borrower's complaint is not resolved to the Borrower's
+            satisfaction within thirty (30) days of escalation, or if the
+            Lender fails to respond within the prescribed period, the Borrower
+            may approach the Reserve Bank – Integrated Ombudsman Scheme
+            (RB-IOS) at the following:
+
+            Website   : https://cms.rbi.org.in
+            Address   : Centralised Receipt and Processing Centre,
+                        4th Floor, Sector 17, Chandigarh – 160017
+
+     7.2.2  The Borrower's right to approach the RBI Ombudsman is in addition
+            to and not in substitution of any other legal right or remedy.
+
+7.3  Arbitration
+
+     7.3.1  Any dispute not resolved through the above mechanisms, which is
+            amenable to arbitration under applicable law, shall be referred to
+            and finally resolved by arbitration in accordance with the
+            Arbitration and Conciliation Act, 1996, as amended.
+
+     7.3.2  The seat and venue of arbitration shall be Mumbai, Maharashtra.
+
+================================================================================
+ARTICLE VIII: GOVERNING LAW AND JURISDICTION
+================================================================================
+
+8.1  This Agreement shall be governed by and construed in accordance with the
+     laws of India.
+
+8.2  Subject to Article VII (Dispute Resolution), the courts at Mumbai,
+     Maharashtra shall have exclusive jurisdiction over any dispute arising
+     out of or in connection with this Agreement.
+
+================================================================================
+ARTICLE IX: GENERAL PROVISIONS
+================================================================================
+
+9.1  Entire Agreement
+
+     This Agreement, together with the Key Fact Statement (Annexure A),
+     Schedule I (Loan Particulars), Schedule II (Schedule of Charges), and the
+     Sanction Letter, constitutes the entire agreement between the Parties with
+     respect to the subject matter hereof and supersedes all prior
+     representations, negotiations, and understandings.
+
+9.2  Amendments
+
+     No amendment to this Agreement shall be valid unless made in writing and
+     signed by authorised representatives of both Parties, except that the
+     Lender may unilaterally amend charges in the Schedule of Charges with
+     thirty (30) days' prior written notice to the Borrower.
+
+9.3  Severability
+
+     If any provision of this Agreement is found by a competent court to be
+     invalid or unenforceable, the remaining provisions shall continue in full
+     force and effect.
+
+9.4  Notices
+
+     All notices under this Agreement shall be in writing and delivered via
+     registered email to the addresses specified in Schedule I, or via
+     registered post to the addresses on record.
+
+================================================================================
+SCHEDULE I: LOAN PARTICULARS
+================================================================================
+
+Borrower Name              :  [BORROWER FULL NAME]
+Borrower PAN               :  [PAN NUMBER]
+Borrower Date of Birth     :  [DOB]
+Registered Address         :  [ADDRESS]
+Email Address              :  [EMAIL]
+Mobile Number              :  [MOBILE]
+Designated Bank Account    :  [BANK NAME] A/C No. [ACCOUNT NUMBER]
+                               IFSC: [IFSC CODE]
+
+Loan Account Number        :  [SYSTEM-GENERATED LOAN ID]
+Loan Amount Sanctioned     :  Rs. [AMOUNT]
+Processing Fee (incl. GST) :  Rs. [AMOUNT]
+Net Disbursement Amount    :  Rs. [AMOUNT]
+Disbursement Date          :  [DATE]
+Interest Rate              :  [RATE]% per annum (reducing balance)
+Annual Percentage Rate     :  [APR]% per annum
+Loan Tenure                :  [MONTHS] months
+EMI Amount                 :  Rs. [EMI]
+First EMI Due Date         :  [DATE]
+Last EMI Due Date          :  [DATE]
+
+[REPAYMENT SCHEDULE TABLE TO BE APPENDED]
+
+================================================================================
+SCHEDULE II: SCHEDULE OF CHARGES
+================================================================================
+
+Charge Type                     Rate / Amount           Applicable GST
+------------------------------  ----------------------  ---------------
+Processing Fee                  [X]% of Loan Amount     18%
+                                (Min. Rs. [MIN],
+                                Max. Rs. [MAX])
+
+NACH Dishonour Charge           Rs. [AMOUNT] per        18%
+                                instance
+
+Penal Charge (Late Payment)     [X]% per month on       18%
+                                overdue amount
+
+Foreclosure Charge (fixed rate) [X]% of outstanding     18%
+                                principal (after
+                                [N] months)
+
+Part-Prepayment Charge          [X]% of prepaid         18%
+                                amount
+
+Duplicate Statement / NOC       Rs. [AMOUNT] per        18%
+                                request
+
+================================================================================
+SIGNATURE PAGE
+================================================================================
+
+IN WITNESS WHEREOF, the Parties have executed this Agreement as of the date
+first written above.
+
+For FinTech Lending Solutions Private Limited:
+
+Authorised Signatory:   ___________________________
+Name:                   [NAME]
+Designation:            [DESIGNATION]
+Date:                   [DATE]
+Place:                  Mumbai
+
+For and on behalf of the Borrower:
+
+Borrower Signature:     ___________________________
+Name:                   [BORROWER NAME]
+Date:                   [DATE]
+Place:                  [PLACE]
+
+[Digitally accepted via the Company's mobile application / OTP-based
+digital consent recorded on [DATE] at [TIME] IST, with IP address [IP]
+and device ID [DEVICE ID]]
+
+================================================================================
+ANNEXURE A: KEY FACT STATEMENT
+================================================================================
+
+[TO BE POPULATED WITH STANDARDISED KFS AS PER RBI CIRCULAR
+RBI/2023-24/86 DATED 07 DECEMBER 2023 PRIOR TO EXECUTION]
+
+================================================================================
+END OF DOCUMENT – FLS/CONT/PLA/2024/T-001 v4.1
+================================================================================

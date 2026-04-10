@@ -1,0 +1,627 @@
+================================================================================
+FINTECH LENDING SOLUTIONS PRIVATE LIMITED
+DIGITAL LENDING POLICY
+================================================================================
+
+Document Reference  : FLS/POL/DLP/2024/001
+Version             : 3.2
+Effective Date      : 01 April 2024
+Previous Version    : 2.1 (dated 01 October 2022)
+Review Date         : 31 March 2026
+Classification      : Internal – Restricted
+
+Board Approval      : Resolution No. BRD/2024/032, dated 15 March 2024
+Approved By         : Board of Directors, FinTech Lending Solutions Pvt. Ltd.
+Policy Owner        : Chief Compliance Officer
+Reviewed By         : Risk Management Committee, Legal & Compliance Department
+
+================================================================================
+REGULATORY REFERENCES
+================================================================================
+
+This policy has been formulated in compliance with and with reference to:
+
+  (a) Reserve Bank of India – Guidelines on Digital Lending dated
+      02 September 2022 (RBI/2022-23/111 DOR.CRE.REC.66/21.07.001/2022-23)
+
+  (b) Reserve Bank of India – Fair Practices Code for NBFCs (Master Direction
+      DNBR.PD.007/03.10.119/2016-17, as amended)
+
+  (c) Reserve Bank of India – Master Direction on KYC (MD on KYC,
+      RBI/2015-16/42 DBR.AML.BC.No.81/14.01.001/2015-16, as amended)
+
+  (d) Prevention of Money Laundering Act, 2002 and Rules thereunder
+
+  (e) Information Technology Act, 2000 and the IT (Amendment) Act, 2008
+
+  (f) Digital Personal Data Protection Act, 2023
+
+  (g) Reserve Bank of India Circular on Penal Charges in Loan Accounts
+      (RBI/2023-24/53, dated 18 August 2023)
+
+  (h) Reserve Bank of India – Key Facts Statement for Retail and MSME Loans
+      (RBI/2023-24/86, dated 07 December 2023)
+
+================================================================================
+SECTION 1: PREAMBLE AND PURPOSE
+================================================================================
+
+1.1  FinTech Lending Solutions Private Limited ("the Company") is a Non-Banking
+     Financial Company – Investment and Credit Company (NBFC-ICC) registered
+     with the Reserve Bank of India (Certificate of Registration No.
+     N-14.03678, dated 12 June 2018). The Company operates a digital lending
+     platform for the origination, processing, and servicing of personal loans,
+     business loans, and Buy Now Pay Later (BNPL) products.
+
+1.2  This Digital Lending Policy ("Policy") establishes the framework,
+     procedures, and standards governing all lending activities conducted
+     through digital channels. It is intended to ensure that the Company's
+     digital lending operations are conducted in a fair, transparent, and
+     responsible manner, in full compliance with applicable regulatory
+     requirements.
+
+1.3  The objectives of this Policy are to:
+
+     (a) Define the scope and applicability of digital lending operations;
+     (b) Establish robust Know Your Customer (KYC) and customer due diligence
+         procedures;
+     (c) Ensure fair and transparent pricing, disclosure, and collection
+         practices;
+     (d) Protect the rights and interests of borrowers;
+     (e) Maintain data privacy, security, and governance standards;
+     (f) Provide for grievance redressal and dispute resolution mechanisms.
+
+================================================================================
+SECTION 2: SCOPE AND APPLICABILITY
+================================================================================
+
+2.1  This Policy applies to all lending products and services offered by the
+     Company through digital channels, including but not limited to:
+
+     (a) Personal Loans (secured and unsecured);
+     (b) Business Loans to Micro, Small, and Medium Enterprises (MSMEs);
+     (c) Buy Now Pay Later (BNPL) credit facilities;
+     (d) Credit lines and revolving credit facilities;
+     (e) Any other loan product offered through the Company's mobile
+         application, website, or Application Programming Interface (API)
+         integrations with lending service providers (LSPs).
+
+2.2  This Policy applies to:
+
+     (a) All employees of the Company involved in digital lending operations;
+     (b) All Lending Service Providers (LSPs) and technology service providers
+         engaged by the Company;
+     (c) All Recovery Agents empanelled by the Company;
+     (d) All co-lending partners and regulated entity partners.
+
+2.3  Products offered through physical or branch channels are governed
+     separately by the Company's Retail Lending Policy, though KYC and Fair
+     Practices provisions of this Policy shall apply to all channels.
+
+2.4  In the event of any conflict between this Policy and applicable RBI
+     guidelines or other statutory regulations, the applicable regulations
+     shall prevail, and this Policy shall be interpreted accordingly.
+
+================================================================================
+SECTION 3: KNOW YOUR CUSTOMER (KYC) PROCEDURES
+================================================================================
+
+3.1  General Principles
+
+     3.1.1  The Company shall undertake Customer Due Diligence (CDD) for all
+            prospective borrowers prior to onboarding, in accordance with the
+            RBI Master Direction on KYC (as amended from time to time) and the
+            Prevention of Money Laundering Act, 2002.
+
+     3.1.2  KYC verification shall be completed before disbursement of any
+            loan. No loan shall be disbursed to a customer who has not
+            completed the applicable KYC process.
+
+     3.1.3  The Company shall maintain a Customer Risk Profile for each
+            borrower, categorized as Low, Medium, or High risk, based on
+            factors including loan amount, transaction profile, geographic
+            location, and source of funds.
+
+3.2  Aadhaar-Based e-KYC (Loans up to Rs. 50,000)
+
+     3.2.1  For loan applications where the sanctioned loan amount does not
+            exceed Rupees Fifty Thousand (Rs. 50,000/-), the Company may
+            conduct KYC verification through Aadhaar-based e-KYC pursuant to
+            Section 11A of the Prevention of Money Laundering Act, 2002, and
+            applicable UIDAI guidelines.
+
+     3.2.2  Aadhaar e-KYC shall be conducted through the following process:
+
+            (a) The borrower shall provide their Aadhaar number (masked) and
+                consent to e-KYC verification through the Company's digital
+                platform;
+            (b) One-Time Password (OTP) authentication shall be completed
+                using the mobile number registered with UIDAI;
+            (c) Demographic data (name, date of birth, address, photograph)
+                shall be retrieved from UIDAI's CIDR and verified;
+            (d) The borrower's PAN shall be verified against the Income Tax
+                Department's database through PAN verification API;
+            (e) Liveness check through facial recognition technology shall be
+                conducted to verify the physical presence of the applicant.
+
+     3.2.3  Aadhaar e-KYC shall be treated as "Officially Valid Document"
+            (OVD) verification. The Company shall not store Aadhaar numbers in
+            plain text and shall comply with all data protection requirements
+            under the Aadhaar (Targeted Delivery of Financial and Other
+            Subsidies, Benefits and Services) Act, 2016.
+
+     3.2.4  Customers onboarded through Aadhaar e-KYC shall be subject to
+            transaction limits as prescribed by the RBI from time to time,
+            including aggregate credit limit restrictions applicable to
+            small/limited KYC accounts.
+
+3.3  Video-Based Customer Identification Process (V-CIP) (Loans above Rs. 50,000)
+
+     3.3.1  For loan applications where the sanctioned loan amount exceeds
+            Rupees Fifty Thousand (Rs. 50,000/-), the Company shall mandatorily
+            conduct Video-based Customer Identification Process (V-CIP) as
+            prescribed under the RBI Master Direction on KYC, Clause 18.
+
+     3.3.2  V-CIP shall be conducted by an authorised and trained official of
+            the Company and shall include:
+
+            (a) A live, real-time audio-visual interaction with the prospective
+                borrower;
+            (b) Verification of the customer's identity by checking the
+                customer's face against the photograph on the submitted OVD
+                and the data retrieved from OVD issuers;
+            (c) Verification of a current and valid OVD (Aadhaar, Passport,
+                Driving Licence, or Voter ID Card) presented during the video
+                interaction;
+            (d) Verification of PAN card (physical or e-PAN);
+            (e) Geocoding of the customer's current location to ensure the
+                interaction is conducted from within India;
+            (f) Generation of a randomly assigned question set to be answered
+                by the customer to confirm liveness and prevent spoofing;
+            (g) Recording and secure storage of the V-CIP session with full
+                audit trail.
+
+     3.3.3  The V-CIP session recording shall be stored securely for a minimum
+            period of five (5) years from the date of completion. Access to
+            V-CIP recordings shall be restricted to authorised personnel on a
+            need-to-know basis.
+
+     3.3.4  V-CIP sessions shall be conducted using the Company's proprietary
+            technology platform, which shall comply with RBI's technical
+            specifications for V-CIP including end-to-end encryption and
+            tamper-proof audit logs.
+
+3.4  Periodic Re-KYC
+
+     3.4.1  The Company shall conduct periodic Re-KYC for all existing
+            borrowers at the following intervals:
+
+            (a) High-Risk Customers       : Every one (1) year
+            (b) Medium-Risk Customers     : Every two (2) years
+            (c) Low-Risk Customers        : Every two (2) years
+
+     3.4.2  Re-KYC shall be triggered automatically by the Company's lending
+            management system based on the customer's risk classification and
+            the date of last KYC completion.
+
+     3.4.3  Re-KYC shall involve:
+
+            (a) Confirmation of identity and address documents (re-submission
+                or re-verification through digital sources);
+            (b) Update of contact information (mobile number, email address);
+            (c) Reassessment of customer risk profile;
+            (d) Completion of fresh consent for data usage and processing.
+
+     3.4.4  If a customer fails to complete Re-KYC within thirty (30) days of
+            the due date, after having been notified at least three (3) times
+            through registered communication channels:
+
+            (a) No new loan disbursements shall be made to the customer;
+            (b) Any pending loan applications shall be placed on hold;
+            (c) The matter shall be escalated to the Compliance Officer.
+
+3.5  Enhanced Due Diligence (EDD)
+
+     3.5.1  Enhanced Due Diligence shall be conducted for:
+
+            (a) Politically Exposed Persons (PEPs) and their immediate family
+                members and close associates;
+            (b) Customers from high-risk geographies as notified by FATF;
+            (c) Customers whose source of funds or income cannot be verified
+                through standard documentation;
+            (d) Customers with complex or unusual loan transaction patterns.
+
+================================================================================
+SECTION 4: LOAN APPRAISAL AND CREDIT ASSESSMENT
+================================================================================
+
+4.1  All credit decisions shall be based on an objective assessment of the
+     borrower's creditworthiness, repayment capacity, and overall risk profile.
+
+4.2  The Company shall pull credit bureau reports from at least one (1) SEBI-
+     registered Credit Information Company (CIC) – currently CIBIL TransUnion,
+     CRIF High Mark, Experian, or Equifax – for every loan application.
+
+4.3  Credit scoring models used by the Company shall be periodically validated
+     (at least annually) and approved by the Risk Management Committee.
+
+4.4  No loan shall be disbursed solely on the basis of algorithmic credit
+     assessment without human oversight and approval for loan amounts exceeding
+     the threshold prescribed by the Risk Management Committee (currently
+     Rs. 2,00,000/-).
+
+================================================================================
+SECTION 5: LOAN DOCUMENTATION AND KEY FACT STATEMENT
+================================================================================
+
+5.1  Key Fact Statement (KFS)
+
+     5.1.1  The Company shall mandatorily provide a Key Fact Statement (KFS)
+            to every borrower prior to the execution of the loan agreement, in
+            accordance with RBI Circular RBI/2023-24/86 dated 07 December 2023.
+
+     5.1.2  The KFS shall be in the standardised format prescribed by the RBI
+            and shall include:
+
+            (a) Annual Percentage Rate (APR) of the loan, computed in a
+                standardised manner encompassing all fees, charges, and
+                interest;
+            (b) Loan amount, tenure, EMI amount;
+            (c) Processing fee, documentation charges, and other upfront fees;
+            (d) Penal charges applicable on default;
+            (e) Grievance redressal contact details;
+            (f) Recovery agent details (if applicable).
+
+     5.1.3  The KFS shall be provided in English and in the vernacular language
+            of the borrower's state of residence (where feasible).
+
+     5.1.4  No loan agreement shall be executed unless the borrower has
+            acknowledged receipt and understanding of the KFS through a
+            digitally recorded consent.
+
+================================================================================
+SECTION 6: INTEREST RATE AND CHARGES
+================================================================================
+
+6.1  Annual Percentage Rate Disclosure
+
+     6.1.1  The Company shall disclose the Annual Percentage Rate (APR) for
+            all loan products on its website, mobile application, and in the
+            Key Fact Statement prior to loan disbursement.
+
+     6.1.2  The APR shall be computed on a reducing balance basis and shall
+            include all costs associated with the loan, including:
+
+            (a) Applicable interest rate;
+            (b) Processing fee (annualised);
+            (c) Insurance premium (if any);
+            (d) Any other mandatory charges.
+
+     6.1.3  The APR shall be expressed as a single, consolidated figure and
+            shall be prominently displayed in all loan-related communications
+            and on the loan sanction letter.
+
+6.2  Prohibition on Hidden Charges
+
+     6.2.1  The Company shall not levy any charges or fees on borrowers that
+            are not disclosed in the Key Fact Statement, loan agreement, or the
+            Company's Schedule of Charges published on its website.
+
+     6.2.2  The Schedule of Charges shall be reviewed and updated at least
+            once annually and whenever there is a change in applicable charges.
+            Any revision to charges shall be communicated to affected borrowers
+            with a minimum notice period of thirty (30) days.
+
+     6.2.3  No third party (including Lending Service Providers and technology
+            partners) shall be permitted to levy any charge on the borrower
+            directly. All charges shall flow through the Company.
+
+6.3  Penal Interest and Charges
+
+     6.3.1  In accordance with RBI Circular RBI/2023-24/53 dated 18 August
+            2023, the Company shall levy penal charges (and not penal interest)
+            on loan defaults. Penal charges shall not be capitalised, i.e.,
+            further interest shall not be charged on the penal charges.
+
+     6.3.2  Penal charges for default or non-payment shall not exceed:
+
+            (a) For retail borrowers (individuals): two percent (2%) per month
+                on the overdue principal amount; or
+            (b) Such other cap as may be prescribed by the RBI from time to
+                time, whichever is lower.
+
+     6.3.3  Penal charges shall apply only to the overdue installment and shall
+            not be computed on the entire outstanding principal.
+
+     6.3.4  The conditions for levy of penal charges, the rate applicable, and
+            the methodology of calculation shall be disclosed in the KFS and
+            loan agreement.
+
+6.4  Prepayment
+
+     6.4.1  Borrowers shall have the right to prepay or foreclose their loan
+            at any time during the loan tenure.
+
+     6.4.2  No prepayment penalty shall be levied on loans with a floating
+            rate of interest.
+
+     6.4.3  For fixed-rate loans, a prepayment charge, if any, shall be
+            disclosed upfront in the KFS and shall not exceed the amount
+            prescribed in the Company's Schedule of Charges.
+
+================================================================================
+SECTION 7: COOLING-OFF PERIOD
+================================================================================
+
+7.1  Right of Cancellation
+
+     7.1.1  Every borrower shall have the right to cancel a sanctioned and/or
+            disbursed loan without any penalty during a cooling-off period of
+            three (3) calendar days from the date of loan disbursement
+            ("Cooling-Off Period"), in accordance with RBI Digital Lending
+            Guidelines (RBI/2022-23/111).
+
+     7.1.2  The Cooling-Off Period shall commence from the date and time the
+            loan amount is credited to the borrower's designated bank account.
+
+     7.1.3  The existence of the Cooling-Off Period, the procedure for
+            exercising the cancellation right, and the refund process shall be
+            clearly disclosed to the borrower:
+
+            (a) In the Key Fact Statement;
+            (b) In the loan agreement;
+            (c) In the loan disbursement confirmation notification sent to the
+                borrower via SMS, email, and/or in-app notification.
+
+7.2  Exercise of Cancellation Right
+
+     7.2.1  To exercise the right of cancellation, the borrower shall notify
+            the Company through any of the following channels:
+
+            (a) The Company's digital lending application (in-app cancellation
+                request);
+            (b) Email to the designated customer service email address;
+            (c) Customer care helpline (toll-free number);
+            (d) Registered written communication to the Company's registered
+                office or nodal officer.
+
+     7.2.2  The cancellation request must clearly state the borrower's name,
+            loan account number, and explicit intent to cancel the loan.
+
+7.3  Refund Process
+
+     7.3.1  Upon receipt of a valid cancellation request within the Cooling-Off
+            Period, the borrower shall be required to repay the principal
+            amount disbursed together with interest accrued from the date of
+            disbursement to the date of repayment.
+
+     7.3.2  No prepayment penalty, processing fee forfeiture, or any other
+            charge shall be levied on the borrower for exercising the cooling-
+            off right, except for:
+
+            (a) Interest accrued for the period from disbursement to repayment;
+            (b) Actual costs incurred for third-party services already rendered
+                (e.g., insurance premiums paid to third parties), disclosed
+                upfront in the KFS.
+
+     7.3.3  The Company shall process the cancellation and initiate refund of
+            all amounts paid (excluding interest for days the loan was
+            outstanding and disclosed third-party costs) within five (5)
+            business days of receipt of the cancellation request and repayment
+            of the outstanding loan amount.
+
+     7.3.4  Refund shall be processed to the same bank account from which
+            repayment was received, or to the borrower's registered bank
+            account, as applicable.
+
+================================================================================
+SECTION 8: LOAN DISBURSEMENT
+================================================================================
+
+8.1  Disbursement to Borrower Account
+
+     8.1.1  In accordance with RBI Digital Lending Guidelines
+            (RBI/2022-23/111), all loan disbursements shall be made directly
+            to the bank account of the borrower. No loan amount shall be
+            disbursed to any third party, including Lending Service Providers,
+            technology service providers, or any other intermediary.
+
+     8.1.2  The borrower's bank account shall be verified through penny-drop
+            verification or equivalent bank account validation process prior to
+            first disbursement.
+
+     8.1.3  Disbursement shall be made exclusively through NEFT, RTGS, IMPS,
+            or other regulated payment channels. Cash disbursement is strictly
+            prohibited.
+
+8.2  Exceptions
+
+     8.2.1  Notwithstanding Section 8.1.1 above, disbursement to a third party
+            is permissible only in the following circumstances:
+
+            (a) Purchase-linked loans (e.g., BNPL, consumer durable loans)
+                where the loan amount is to be paid to the merchant/seller, as
+                explicitly consented to by the borrower in the loan agreement;
+            (b) Balance transfer or loan takeover transactions, with explicit
+                borrower consent;
+            (c) As otherwise permitted by the RBI.
+
+================================================================================
+SECTION 9: RECOVERY AND COLLECTION PRACTICES
+================================================================================
+
+9.1  Fair Practices Code for Recovery
+
+     9.1.1  The Company is committed to conducting all recovery and collection
+            activities in a fair, transparent, and dignified manner. Recovery
+            operations shall comply with the RBI Fair Practices Code for NBFCs
+            and the Company's Board-approved Recovery Policy.
+
+     9.1.2  Recovery agents engaged by the Company shall be trained and
+            certified in accordance with the Indian Banks' Association (IBA)
+            guidelines and shall comply with this Policy.
+
+9.2  Contact Hours and Communication Standards
+
+     9.2.1  Recovery agents and collection executives shall not contact
+            borrowers before 08:00 hours (8:00 AM) or after 19:00 hours
+            (7:00 PM) Indian Standard Time on any day.
+
+     9.2.2  The total number of calls/contacts per day per borrower shall not
+            exceed three (3) for recovery purposes.
+
+     9.2.3  Recovery agents shall:
+
+            (a) Identify themselves by name and disclose that they are calling
+                on behalf of the Company;
+            (b) Refrain from using abusive, threatening, or humiliating
+                language or behaviour;
+            (c) Refrain from making false representations about the
+                consequences of default;
+            (d) Refrain from contacting the borrower's employer, family
+                members, or relatives except to obtain contact information for
+                the borrower, and only when the borrower cannot be reached;
+            (e) Respect the borrower's request to communicate through a
+                specific channel.
+
+     9.2.4  All communication with borrowers for recovery purposes shall be
+            through the Company's registered communication channels. Recovery
+            agents shall not use personal mobile numbers or unofficial
+            communication channels.
+
+9.3  Prohibition on Harassment and Coercive Practices
+
+     9.3.1  The following practices are strictly prohibited in connection with
+            recovery activities:
+
+            (a) Use of force, threat, or intimidation;
+            (b) Seizure of identity documents (Aadhaar, PAN, Passport);
+            (c) Public shaming or social media exposure of borrowers;
+            (d) Accessing contacts from the borrower's mobile device without
+                explicit consent;
+            (e) Any action that violates the borrower's dignity and privacy.
+
+     9.3.2  Any violation of the recovery practices set out in this Policy
+            shall be subject to strict disciplinary action, including
+            termination of engagement with the recovery agent and reporting to
+            the relevant regulatory authorities.
+
+9.4  NPA Classification and Recovery
+
+     9.4.1  Loans shall be classified as Non-Performing Assets (NPAs) in
+            accordance with RBI prudential norms, currently applicable when
+            interest and/or principal has remained overdue for a period
+            exceeding ninety (90) days.
+
+     9.4.2  Recovery from NPA accounts shall be handled by the Company's
+            dedicated collections team in coordination with empanelled recovery
+            agents and, where necessary, through legal proceedings.
+
+================================================================================
+SECTION 10: DATA SHARING AND CONSENT
+================================================================================
+
+10.1  Data Sharing Framework
+
+      10.1.1  The Company shall not share borrower data with any third party,
+              including Lending Service Providers, without the explicit, prior,
+              informed, and documented consent of the borrower.
+
+      10.1.2  Data sharing shall be governed by the Company's Data Privacy
+              Policy (FLS/POL/DPP/2024/002) and the Digital Personal Data
+              Protection Act, 2023.
+
+10.2  Consent Management
+
+      10.2.1  Consent for data sharing shall be:
+
+              (a) Free from coercion or undue influence;
+              (b) Specific to the purpose for which data is to be shared;
+              (c) Informed – borrowers shall be clearly told what data is
+                  being shared, with whom, and for what purpose;
+              (d) Revocable at any time by the borrower.
+
+      10.2.2  The Company shall not make the grant of a loan conditional upon
+              the borrower consenting to the sharing of data beyond what is
+              required for credit assessment and loan servicing purposes.
+
+10.3  Credit Bureau Reporting
+
+      10.3.1  The Company shall report credit information (disbursements,
+              repayments, defaults, and closures) to all Credit Information
+              Companies (CICs) with which it has membership, within fifteen
+              (15) days of the relevant event.
+
+      10.3.2  In the event of any dispute regarding credit bureau reporting,
+              the Company shall follow the dispute resolution procedure
+              prescribed under the Credit Information Companies (Regulation)
+              Act, 2005.
+
+================================================================================
+SECTION 11: GRIEVANCE REDRESSAL
+================================================================================
+
+11.1  Nodal Officer
+
+      11.1.1  The Company shall designate a Nodal Officer (Principal Nodal
+              Officer for RBI Ombudsman purposes) at the senior management
+              level, responsible for oversight of grievance redressal.
+
+      11.1.2  The contact details of the Nodal Officer shall be published on
+              the Company's website and disclosed in all loan-related
+              communications.
+
+11.2  Internal Grievance Redressal
+
+      11.2.1  Borrowers may lodge complaints through:
+
+              (a) The Company's digital platform (in-app grievance module);
+              (b) Designated email address: grievance@fintechlending.in;
+              (c) Customer Care Helpline: 1800-XXX-XXXX (toll-free);
+              (d) Written correspondence to the Registered/Corporate Office.
+
+      11.2.2  The Company shall acknowledge all complaints within twenty-four
+              (24) hours of receipt and endeavour to resolve the same within
+              fifteen (15) business days.
+
+      11.2.3  Complaints not resolved within thirty (30) days may be escalated
+              to the RBI Integrated Ombudsman Scheme (RBI-IOS) at
+              https://cms.rbi.org.in.
+
+================================================================================
+SECTION 12: POLICY GOVERNANCE AND REVIEW
+================================================================================
+
+12.1  This Policy shall be reviewed by the Risk Management Committee at least
+      annually or upon issuance of any significant regulatory guidance.
+
+12.2  Any material changes to this Policy shall be approved by the Board of
+      Directors.
+
+12.3  Responsibility for implementation of this Policy rests with the Chief
+      Compliance Officer, with oversight by the Board's Risk and Compliance
+      Committee.
+
+12.4  Breaches of this Policy by employees shall be subject to the Company's
+      Disciplinary Policy and, where applicable, regulatory reporting
+      obligations.
+
+================================================================================
+DOCUMENT CONTROL
+================================================================================
+
+Version   Date            Author                  Change Description
+-------   -----------     --------------------    ----------------------------
+1.0       01-Apr-2019     Compliance Team         Initial version
+2.0       01-Oct-2021     CCO / Legal             Revised per RBI FPC updates
+2.1       01-Oct-2022     CCO / Legal             Minor amendments
+3.0       01-Jan-2024     CCO / Risk / Legal      Full revision per RBI Digital
+                                                  Lending Guidelines 2022
+3.1       01-Mar-2024     CCO                     KFS section updated per
+                                                  RBI circular Dec 2023
+3.2       01-Apr-2024     CCO / Board             Penal charges section updated
+                                                  per RBI circular Aug 2023
+
+================================================================================
+END OF DOCUMENT – FLS/POL/DLP/2024/001 v3.2
+================================================================================

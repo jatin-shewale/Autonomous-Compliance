@@ -1,0 +1,663 @@
+================================================================================
+FINTECH LENDING SOLUTIONS PRIVATE LIMITED
+PRODUCT SPECIFICATION DOCUMENT
+BUY NOW PAY LATER (BNPL) CREDIT FACILITY
+================================================================================
+
+Document Reference  : FLS/PROD/BNPL/2024/001
+Version             : 2.3
+Effective Date      : 01 April 2024
+Previous Version    : 1.8 (dated 01 January 2023)
+Review Date         : 31 March 2025
+Classification      : Internal – Restricted
+
+Approved By         : Product Committee and Board of Directors
+                      (Resolution No. BRD/2024/035, dated 15 March 2024)
+Document Owner      : Head – Product Management
+Contributors        : Risk Management, Legal & Compliance, Technology,
+                      Credit Operations, Finance
+
+================================================================================
+REGULATORY AND COMPLIANCE REFERENCES
+================================================================================
+
+  (a) RBI Guidelines on Digital Lending (RBI/2022-23/111, 02 Sep 2022)
+  (b) RBI Fair Practices Code – Master Direction DNBR.PD.007 (as amended)
+  (c) RBI Circular on Penal Charges (RBI/2023-24/53, 18 Aug 2023)
+  (d) RBI Circular on Key Fact Statement (RBI/2023-24/86, 07 Dec 2023)
+  (e) RBI Master Direction on KYC (as amended)
+  (f) RBI Circular on First Loss Default Guarantee (FLDG)
+      (RBI/2022-23/97, 08 Jun 2023)
+  (g) RBI Master Direction – Prudential Framework for Stressed Assets
+  (h) Credit Information Companies (Regulation) Act, 2005
+  (i) Digital Personal Data Protection Act, 2023
+  (j) Payment and Settlement Systems Act, 2007
+
+================================================================================
+SECTION 1: PRODUCT OVERVIEW
+================================================================================
+
+1.1  Product Name
+
+     Product Name (Customer-Facing) : FlexPay – Buy Now Pay Later
+     Product Name (Internal)        : BNPL Credit Facility
+     Product Code                   : FLS-BNPL-001
+     Asset Class                    : Consumer Credit / Retail Lending
+     NBFC Classification            : Credit Facility (revolving)
+
+1.2  Product Description
+
+     1.2.1  FlexPay is a revolving digital credit facility offered by FinTech
+            Lending Solutions Private Limited to eligible individual customers
+            through the Company's mobile application and merchant integration
+            APIs. The product enables customers to purchase goods and services
+            from partner merchants on a deferred payment basis, with flexible
+            repayment options.
+
+     1.2.2  The BNPL credit facility functions as a pre-approved, revolving
+            credit line. Upon merchant checkout, the available credit limit is
+            drawn down for the purchase amount, and the Borrower repays through
+            one of the available repayment plan options.
+
+1.3  Credit Limit
+
+     1.3.1  Maximum Credit Limit     : Rs. 1,00,000 (Rupees One Lakh only)
+            per borrower.
+
+     1.3.2  Minimum Credit Limit     : Rs. 1,000 (Rupees One Thousand only).
+
+     1.3.3  Credit limits are individually assigned based on the Credit
+            Assessment Framework described in Section 4. Limits are dynamic
+            and may be revised (upward or downward) based on repayment behaviour,
+            credit bureau updates, and risk model outputs.
+
+     1.3.4  Limit Enhancement:
+
+            (a) Customers with six (6) months of satisfactory repayment history
+                may be eligible for limit enhancement;
+            (b) Limit enhancement is subject to fresh income assessment and
+                credit bureau check;
+            (c) Maximum limit enhancement in any twelve (12) month period:
+                fifty percent (50%) of existing limit, subject to the overall
+                maximum of Rs. 1,00,000.
+
+1.4  Repayment Tenure Options
+
+     1.4.1  The following repayment tenures are available under the FlexPay
+            BNPL facility:
+
+     -----------------------------------------------------------------------
+     Plan Type          Tenure          Description
+     -----------------------------------------------------------------------
+     Pay Later – 15     15 calendar     Full purchase amount due in a single
+     (Short Term)       days            payment 15 days after purchase.
+
+     Pay Later – 30     30 calendar     Full purchase amount due in a single
+     (Short Term)       days            payment 30 days after purchase.
+
+     EMI – 3 Months     3 months        Equal monthly instalments over 3
+     (EMI Plan)                         months, starting 30 days after
+                                        purchase date.
+
+     EMI – 6 Months     6 months        Equal monthly instalments over 6
+     (EMI Plan)                         months, starting 30 days after
+                                        purchase date.
+     -----------------------------------------------------------------------
+
+================================================================================
+SECTION 2: ELIGIBILITY CRITERIA
+================================================================================
+
+2.1  Age
+
+     Minimum Age  :  21 years (as of date of application)
+     Maximum Age  :  55 years (as of date of application; loan must be
+                     fully repaid before the borrower attains 60 years of age)
+
+2.2  KYC Compliance
+
+     2.2.1  All applicants must have completed a valid, up-to-date KYC
+            verification as prescribed under the RBI Master Direction on KYC.
+
+     2.2.2  KYC Mode:
+
+            (a) Credit limit up to Rs. 50,000  : Aadhaar-based e-KYC
+                                                  (OTP-based) is acceptable.
+            (b) Credit limit above Rs. 50,000  : Video-based Customer
+                                                  Identification Process
+                                                  (V-CIP) is mandatory.
+
+     2.2.3  PAN verification is mandatory for all applicants regardless of
+            credit limit.
+
+2.3  Credit Bureau Score (CIBIL TransUnion Score)
+
+     Minimum CIBIL Score           :  650
+     Preferred Score Range         :  700 and above (for higher limits and
+                                      promotional 0% interest plans)
+     New-to-Credit (NTC) Customers :  Eligible subject to enhanced income
+                                      verification and lower initial limits
+                                      (maximum Rs. 10,000)
+
+     The Company shall check credit bureau reports from at least two CICs
+     (CIBIL TransUnion and CRIF High Mark) for all applications.
+
+2.4  Income and Employment
+
+     2.4.1  Salaried Applicants:
+
+            (a) Minimum net monthly income    : Rs. 15,000
+            (b) Employment type               : Confirmed/permanent employment
+            (c) Minimum employment tenure     : 3 months with current employer
+            (d) Verification                  : Bank statement (last 3 months),
+                                               salary slip (last 2 months), or
+                                               AA (Account Aggregator) data pull
+
+     2.4.2  Self-Employed / Gig Workers / Business Owners:
+
+            (a) Minimum net monthly income    : Rs. 20,000
+            (b) Business vintage              : Minimum 1 year of business
+                                               operation
+            (c) Verification                  : Bank statement (last 6 months),
+                                               GST returns, or AA framework data
+
+2.5  Geographic Eligibility
+
+     Available to residents of India only. Currently not available to
+     residents of the following restricted states/UTs: [TO BE UPDATED PER
+     OPERATIONAL FOOTPRINT]. The Company shall be compliant with all state-
+     level regulatory requirements for lending operations.
+
+2.6  Negative List
+
+     The following categories of applicants are ineligible:
+
+     (a) Individuals with any active NPA or write-off on credit bureau;
+     (b) Individuals with more than two (2) 90+ days overdue (DPD) instances
+         in the last twenty-four (24) months;
+     (c) Individuals on any regulatory, legal, or internal negative list
+         (including fraud suspects, court defaulters, and PMLA watchlists);
+     (d) Individuals below 21 or above 55 years of age;
+     (e) Non-resident Indians (NRIs) not holding NRO accounts.
+
+================================================================================
+SECTION 3: PRICING AND CHARGES
+================================================================================
+
+3.1  Interest Rate Structure
+
+     3.1.1  Short-Tenure Pay Later Plans (15 days / 30 days):
+
+            (a) Zero percent (0%) interest for the standard pay-later period,
+                subject to:
+                (i)  Full repayment by the due date;
+                (ii) Borrower eligibility for 0% promotional plan (CIBIL
+                     score 700+ or as determined by the credit model);
+                (iii) The credit cost for 0% plans being recovered through
+                      Merchant Discount Rate (MDR) charged to partner
+                      merchants.
+
+            (b) For customers not eligible for the 0% plan, interest shall be
+                charged at [APPLICABLE RATE]% per annum on reducing balance.
+
+     3.1.2  EMI Plans (3 months / 6 months):
+
+     -----------------------------------------------------------------------
+     Tenure   CIBIL Score Band    Interest Rate (p.a.)   Effective APR
+     -----------------------------------------------------------------------
+     3 months    700+             14.0%                   Approx. 14.8% APR
+     3 months    650–699          18.0%                   Approx. 19.1% APR
+     6 months    700+             18.0%                   Approx. 19.2% APR
+     6 months    650–699          24.0%                   Approx. 25.7% APR
+     -----------------------------------------------------------------------
+
+            (a) Interest rates are computed on a monthly reducing balance basis.
+            (b) APR figures are indicative and include processing fee.
+            (c) Final APR shall be disclosed in the Key Fact Statement issued
+                to each customer at the time of each transaction/purchase.
+
+3.2  Schedule of Charges
+
+     -----------------------------------------------------------------------
+     Charge Type                  Rate / Amount          Notes
+     -----------------------------------------------------------------------
+     Processing Fee               0% to 2% of            Disclosed in KFS;
+     (per transaction)            transaction amount      included in APR
+                                  (or Rs. 99 flat)        calculation
+
+     Late Payment Charge          Rs. [X] per day or      Penal charge (not
+     (post due date)              [Y]% per month on       penal interest) per
+                                  overdue amount          RBI Circular Aug 2023
+                                  (lower of the two)      Not capitalised
+
+     NACH Dishonour Charge        Rs. 500 per             Plus applicable GST
+                                  dishonour instance
+
+     Credit Limit Enhancement     Rs. 99 (one-time)       Plus applicable GST
+     Processing Charge
+
+     Statement Charges            Nil (digital            Physical statement
+                                  statements free)        Rs. 50 per request
+     -----------------------------------------------------------------------
+
+3.3  Key Fact Statement (KFS)
+
+     3.3.1  A KFS shall be provided to the borrower for each individual BNPL
+            transaction (or for each EMI plan activation) in the standardised
+            format prescribed by the RBI Circular RBI/2023-24/86 dated
+            07 December 2023.
+
+     3.3.2  The KFS shall be provided digitally (in-app) and the borrower must
+            accept the KFS before the transaction is processed.
+
+     3.3.3  The KFS shall include the all-inclusive APR for each repayment
+            plan option presented to the borrower at checkout.
+
+================================================================================
+SECTION 4: CREDIT ASSESSMENT FRAMEWORK
+================================================================================
+
+4.1  Credit Decisioning Approach
+
+     4.1.1  Credit decisions for the BNPL product are driven by the Company's
+            proprietary credit scoring model ("FlexScore") combined with bureau
+            data and alternate data sources, subject to human oversight as
+            required by the Company's Digital Lending Policy.
+
+     4.1.2  FlexScore incorporates the following input variables:
+
+            (a) Bureau Variables (weight: 40%):
+                - CIBIL TransUnion score and payment history
+                - Number of active credit facilities
+                - Credit utilisation ratio
+                - Enquiry count (last 3/6/12 months)
+                - Delinquency history (30+/60+/90+ DPD)
+
+            (b) Income and Employment Variables (weight: 30%):
+                - Net monthly income (salary/business income)
+                - Income stability (employment tenure, income growth)
+                - Debt-to-income (DTI) ratio
+                - Account Aggregator (AA)-derived bank transaction data
+
+            (c) Behavioural Variables (weight: 20%):
+                - App engagement and transaction history (existing customers)
+                - Repayment behaviour on previous BNPL transactions
+                - Average account balance
+
+            (d) Demographic Variables (weight: 10%):
+                - Age, location, device fingerprint
+                - KYC quality score
+
+4.2  Credit Limit Assignment
+
+     4.2.1  Credit limits are assigned using the following tiered framework:
+
+     -----------------------------------------------------------------------
+     FlexScore Band   Assigned Limit Range        Remarks
+     -----------------------------------------------------------------------
+     800+             Rs. 75,001 – Rs. 1,00,000   Eligible for 0% plans
+     700–799          Rs. 40,001 – Rs. 75,000     Eligible for 0% plans
+     650–699          Rs. 10,001 – Rs. 40,000     EMI plans; higher pricing
+     NTC (<= 650)     Rs. 1,000 – Rs. 10,000      Starter limits; monitored
+     -----------------------------------------------------------------------
+
+4.3  Model Governance
+
+     4.3.1  The FlexScore model shall be:
+
+            (a) Validated by an independent internal model validation team at
+                least annually;
+            (b) Reviewed by the Risk Management Committee on a half-yearly
+                basis, with performance metrics (Gini coefficient, KS
+                statistic, PSI) presented;
+            (c) Subjected to stress testing and champion-challenger testing
+                for significant model changes.
+
+     4.3.2  All model changes materially affecting credit policy shall require
+            approval from the Chief Risk Officer and the Risk Management
+            Committee.
+
+================================================================================
+SECTION 5: DISBURSEMENT AND SETTLEMENT
+================================================================================
+
+5.1  Disbursement Flow
+
+     5.1.1  Upon successful completion of a BNPL transaction:
+
+            (a) Transaction approval is communicated to the partner merchant
+                in real-time through the payment gateway / API integration;
+            (b) Settlement to the merchant shall occur on T+1 Business Day
+                (T = date of transaction) via NEFT/RTGS/IMPS;
+            (c) The corresponding credit is booked in the borrower's loan
+                account simultaneously with merchant settlement.
+
+     5.1.2  In accordance with RBI Digital Lending Guidelines
+            (RBI/2022-23/111), all disbursements shall flow through the
+            Company's escrow/nodal account, and not through the Lending Service
+            Provider's or merchant's account.
+
+5.2  Merchant Settlement Terms
+
+     5.2.1  Merchant Discount Rate (MDR):
+
+            (a) Standard MDR for 0% customer plans : [X]% of transaction value
+            (b) Standard MDR for paid plans        : [Y]% of transaction value
+            (c) MDR is negotiated bilaterally and set out in individual
+                Merchant Agreement terms.
+
+     5.2.2  Settlement Reconciliation:
+
+            (a) Daily reconciliation of transaction files between the Company,
+                payment gateway, and merchants;
+            (b) Disputes to be raised within five (5) Business Days of
+                transaction date;
+            (c) Chargeback and refund processing within fifteen (15) Business
+                Days of a valid dispute being raised.
+
+5.3  Refunds
+
+     5.3.1  Merchant-initiated refunds (returns/cancellations):
+
+            (a) Upon receipt of refund instructions from the merchant, the
+                Company shall credit the refund amount to the borrower's BNPL
+                credit limit within two (2) Business Days;
+            (b) If EMI plan is active and the refund covers the full
+                outstanding amount, the EMI schedule shall be cancelled and
+                any charges refunded proportionately.
+
+================================================================================
+SECTION 6: COMPLIANCE REQUIREMENTS
+================================================================================
+
+6.1  Key Fact Statement Requirements
+
+     As detailed in Section 3.3 above, a KFS shall be issued for each
+     BNPL transaction as required under RBI Circular RBI/2023-24/86.
+
+6.2  First Loss Default Guarantee (FLDG) Cap
+
+     6.2.1  The Company may enter into risk-sharing arrangements with merchant
+            partners or co-lending partners through a First Loss Default
+            Guarantee (FLDG) structure, subject to the following conditions in
+            accordance with RBI Circular RBI/2022-23/97 (dated 08 June 2023):
+
+            (a) The FLDG provided by any single party shall not exceed five
+                percent (5%) of the loan portfolio originated by that party
+                ("FLDG Cap");
+            (b) FLDG arrangements shall be fully documented in a written
+                agreement disclosing the nature, amount, and conditions of
+                the guarantee;
+            (c) FLDG arrangements shall be disclosed in the Company's financial
+                statements and regulatory returns as required;
+            (d) FLDG shall be invoked only after exhausting reasonable
+                collection efforts and in accordance with the agreed trigger
+                mechanism;
+            (e) The Company shall not use FLDG as a mechanism to circumvent
+                its obligations under prudential norms.
+
+     6.2.2  Total FLDG exposure across all partners shall be monitored monthly
+            by the Risk Management team and reported to the Risk Management
+            Committee.
+
+6.3  Credit Bureau Reporting
+
+     6.3.1  In accordance with the Credit Information Companies (Regulation)
+            Act, 2005 and applicable RBI directions, the Company shall report
+            credit information for all BNPL borrowers to all Credit Information
+            Companies (CICs) with which it has membership.
+
+     6.3.2  Reporting timelines:
+
+            (a) New disbursements (account opening)  : Within fifteen (15) days
+                                                       of the first drawdown;
+            (b) Monthly account status updates       : Within fifteen (15) days
+                                                       of the end of each month;
+            (c) Account closure / full repayment     : Within fifteen (15) days
+                                                       of the event;
+            (d) NPA classification                   : Within fifteen (15) days
+                                                       of the NPA trigger date.
+
+     6.3.3  Accuracy of credit bureau reporting shall be verified through
+            monthly reconciliation between the Company's loan management
+            system and CIC acknowledgement reports.
+
+6.4  Cooling-Off Period
+
+     In accordance with RBI Digital Lending Guidelines, a three (3) calendar
+     day cooling-off period applies from the date of first drawdown under each
+     BNPL credit limit. Cancellation and refund procedures are as set out in
+     the BNPL Customer Agreement and the Company's Digital Lending Policy
+     (FLS/POL/DLP/2024/001).
+
+6.5  Data Privacy and Consent
+
+     6.5.1  The Company shall obtain granular, specific consent from borrowers
+            for each category of data collected and processed in connection
+            with the BNPL facility, including transaction data, spending
+            pattern analytics, and third-party merchant data sharing.
+
+     6.5.2  Processing of personal data shall comply with the Digital Personal
+            Data Protection Act, 2023 and the Company's Data Privacy Policy
+            (FLS/POL/DPP/2024/002).
+
+     6.5.3  Borrower transaction data shall not be shared with merchants or
+            third parties beyond what is strictly necessary for transaction
+            processing and as consented to by the borrower.
+
+6.6  Fair Practices Code
+
+     All interactions with BNPL borrowers for marketing, onboarding, servicing,
+     and recovery shall comply with the RBI Fair Practices Code for NBFCs
+     (Master Direction DNBR.PD.007/03.10.119/2016-17) and the Company's Digital
+     Lending Policy.
+
+================================================================================
+SECTION 7: RISK MANAGEMENT
+================================================================================
+
+7.1  Portfolio Risk Appetite and Concentration Limits
+
+     7.1.1  The BNPL portfolio shall operate within the following risk
+            appetite parameters approved by the Board's Risk and Compliance
+            Committee:
+
+     -----------------------------------------------------------------------
+     Risk Parameter                     Limit/Threshold
+     -----------------------------------------------------------------------
+     Maximum portfolio size             Rs. 500 Crore (outstanding)
+     Maximum single-borrower exposure   Rs. 1,00,000 (credit limit)
+     Maximum exposure to NTC borrowers  15% of total BNPL portfolio
+     Maximum exposure per merchant      20% of total BNPL portfolio
+     Maximum FLDG per partner           5% of portfolio originated by
+                                        that partner (RBI limit)
+     Maximum DPD 30+ as % of portfolio  8% (early warning at 6%)
+     Maximum NPA (90+ DPD)              3% (early warning at 2%)
+     -----------------------------------------------------------------------
+
+     7.1.2  Portfolio concentration limits shall be monitored weekly by the
+            Risk Management team. Breaches of early warning thresholds shall
+            trigger a review by the Chief Risk Officer within forty-eight (48)
+            hours.
+
+7.2  NPA Classification and Provisioning
+
+     7.2.1  NPA Classification:
+
+            Loans where principal or interest remains overdue for a period
+            exceeding ninety (90) days shall be classified as Non-Performing
+            Assets (NPAs) in accordance with RBI prudential norms.
+
+            Staging:
+            (a) Stage 1 (Standard) : 0–29 days past due; provision at 1% of
+                                     outstanding principal
+            (b) Stage 2 (SMA)      : 30–89 days past due; provision at 25% of
+                                     outstanding principal
+            (c) Stage 3 (NPA)      : 90+ days past due; provision at 50–100%
+                                     depending on security, ageing, and
+                                     recovery prospects
+
+     7.2.2  Provisioning requirements shall be reviewed by the Finance team
+            monthly and reported to the Audit Committee quarterly.
+
+7.3  Early Warning System (EWS)
+
+     7.3.1  The Company shall operate an Early Warning System to identify
+            borrowers at risk of default based on the following signals:
+
+            (a) Two (2) or more missed or partial EMI payments in the last
+                three (3) months;
+            (b) Significant deterioration in CIBIL score (30+ point drop in
+                one month);
+            (c) Multiple credit enquiries in a short period;
+            (d) NACH debit failure for two (2) consecutive months;
+            (e) High credit utilisation across the borrower's credit
+                facilities (>80% of total limits).
+
+     7.3.2  Borrowers flagged by the EWS shall be placed on the "Watchlist"
+            and proactive outreach shall be initiated by the collections team.
+
+7.4  Fraud Risk Management
+
+     7.4.1  The Company shall deploy the following fraud prevention measures:
+
+            (a) Device fingerprinting and behavioural biometrics at login;
+            (b) Transaction velocity checks (number and amount of transactions
+                in defined time windows);
+            (c) Geolocation and IP address verification;
+            (d) Machine learning-based transaction anomaly detection;
+            (e) Real-time integration with the RBI's Centralised Fraud
+                Registry (where mandated).
+
+================================================================================
+SECTION 8: TECHNOLOGY INTEGRATION
+================================================================================
+
+8.1  Platform Architecture
+
+     8.1.1  The FlexPay BNPL product is built on a cloud-native, API-first
+            architecture hosted on [CLOUD PROVIDER] data centres in India,
+            compliant with RBI data localisation requirements.
+
+     8.1.2  Core technology components:
+
+            (a) Loan Origination System (LOS)  : In-house developed,
+                                                 handles application intake,
+                                                 credit decisioning, KYC
+                                                 integration, and limit
+                                                 assignment
+            (b) Loan Management System (LMS)   : Third-party (vendor:
+                                                 [VENDOR NAME]), handles
+                                                 account management,
+                                                 disbursement, repayment
+                                                 processing, and NPA
+                                                 classification
+            (c) Payment Gateway                : Integration with
+                                                 [PAYMENT GATEWAY PROVIDER]
+                                                 for merchant settlement
+            (d) NACH Platform                  : Integration with
+                                                 [NACH SERVICE PROVIDER]
+                                                 for EMI collection
+            (e) Credit Bureau APIs             : CIBIL TransUnion,
+                                                 CRIF High Mark (primary
+                                                 and secondary bureaux)
+            (f) KYC APIs                       : UIDAI (Aadhaar e-KYC),
+                                                 V-CIP platform,
+                                                 PAN verification
+            (g) Account Aggregator (AA)        : Sahamati network integration
+                                                 for consent-based financial
+                                                 data access
+
+8.2  Merchant Integration
+
+     8.2.1  Partner merchants may integrate FlexPay BNPL through:
+
+            (a) Redirect API (checkout page redirect to FlexPay);
+            (b) Embedded SDK (iOS and Android);
+            (c) White-label web widget (for web checkouts).
+
+     8.2.2  All merchant API integrations shall:
+
+            (a) Use OAuth 2.0 for authentication;
+            (b) Communicate over TLS 1.3 encrypted channels;
+            (c) Be subject to API security review and rate-limiting;
+            (d) Comply with PCI-DSS standards where applicable.
+
+8.3  System Availability and Resilience
+
+     8.3.1  Target system availability (uptime)     : 99.9% monthly
+     8.3.2  Recovery Time Objective (RTO)           : 4 hours
+     8.3.3  Recovery Point Objective (RPO)          : 1 hour
+     8.3.4  Disaster Recovery (DR) site             : Active-passive DR in
+                                                      secondary availability
+                                                      zone within India
+     8.3.5  DR drill frequency                      : Semi-annually
+
+8.4  Security and Compliance Controls
+
+     8.4.1  All systems processing customer data shall comply with:
+
+            (a) RBI IT Governance Master Direction (RBI/2023-24/68);
+            (b) ISO/IEC 27001:2022 (target certification: FY2025);
+            (c) OWASP Top 10 for application security;
+            (d) Annual VAPT (Vulnerability Assessment and Penetration Testing)
+                by a CERT-In empanelled third-party vendor.
+
+================================================================================
+SECTION 9: PRODUCT GOVERNANCE AND REVIEW
+================================================================================
+
+9.1  Product Committee
+
+     9.1.1  The FlexPay BNPL product is governed by the Product Committee
+            comprising the Head of Product, Chief Risk Officer, Chief
+            Compliance Officer, Chief Technology Officer, and Head of Credit.
+
+     9.1.2  The Product Committee shall meet monthly to review product
+            performance, portfolio health, regulatory changes, and any
+            required product modifications.
+
+9.2  Annual Product Review
+
+     9.2.1  A comprehensive product review shall be conducted annually,
+            covering:
+
+            (a) Portfolio performance (growth, NPA rates, collections);
+            (b) Regulatory compliance status;
+            (c) Customer experience metrics (NPS, complaint volumes);
+            (d) Pricing competitiveness and profitability;
+            (e) Technology and operational risks.
+
+9.3  Change Management
+
+     9.3.1  Material changes to product features, pricing, eligibility
+            criteria, or credit policy shall require:
+
+            (a) Risk Management Committee approval for changes affecting
+                credit risk;
+            (b) Legal & Compliance clearance for regulatory compliance;
+            (c) Board approval for changes material to the business or risk
+                profile.
+
+================================================================================
+DOCUMENT CONTROL
+================================================================================
+
+Version   Date            Author                  Change Description
+-------   -----------     --------------------    ----------------------------
+1.0       01-Oct-2021     Product Team            Initial BNPL product launch
+1.5       01-Apr-2022     Product / Risk          Limit and pricing revisions
+1.8       01-Jan-2023     Product / Compliance    RBI DL Guidelines alignment
+2.0       01-Sep-2023     Product / Risk / Legal  FLDG section; V-CIP KYC;
+                                                  EWS framework added
+2.1       01-Dec-2023     Product / Compliance    KFS per RBI Dec 2023 circular
+2.2       01-Feb-2024     Risk                    Penal charges per RBI Aug
+                                                  2023; provisioning updates
+2.3       01-Apr-2024     Product Committee /     Full annual review; AA
+                          Board                   integration; credit bureau
+                                                  reporting timelines; risk
+                                                  appetite update
+
+================================================================================
+END OF DOCUMENT – FLS/PROD/BNPL/2024/001 v2.3
+================================================================================

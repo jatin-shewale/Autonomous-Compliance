@@ -1,0 +1,641 @@
+================================================================================
+FINTECH LENDING SOLUTIONS PRIVATE LIMITED
+DATA PRIVACY AND PROTECTION POLICY
+================================================================================
+
+Document Reference  : FLS/POL/DPP/2024/002
+Version             : 2.0
+Effective Date      : 01 April 2024
+Previous Version    : 1.3 (dated 01 November 2022)
+Review Date         : 31 March 2026
+Classification      : Internal – Restricted
+
+Board Approval      : Resolution No. BRD/2024/033, dated 15 March 2024
+Approved By         : Board of Directors, FinTech Lending Solutions Pvt. Ltd.
+Policy Owner        : Chief Information Security Officer (CISO)
+Co-Owners           : Chief Compliance Officer, Data Protection Officer
+Reviewed By         : Information Security Committee, Legal & Compliance
+                      Department, External Privacy Counsel
+
+================================================================================
+REGULATORY AND STATUTORY REFERENCES
+================================================================================
+
+This Policy has been formulated in compliance with and with reference to:
+
+  (a) Digital Personal Data Protection Act, 2023 ("DPDP Act") and Rules
+      thereunder (as notified);
+
+  (b) Information Technology Act, 2000 ("IT Act") and the Information
+      Technology (Amendment) Act, 2008;
+
+  (c) Information Technology (Reasonable Security Practices and Procedures
+      and Sensitive Personal Data or Information) Rules, 2011
+      ("IT SPDI Rules");
+
+  (d) Reserve Bank of India – Master Direction on Information Technology
+      Governance, Risk, Controls and Assurance Practices (RBI/2023-24/68,
+      dated 07 November 2023) ("RBI IT Governance Master Direction");
+
+  (e) Reserve Bank of India – Master Direction on Digital Payment Security
+      Controls (RBI/2020-21/68, dated 18 February 2021);
+
+  (f) Reserve Bank of India – Guidelines on Storage of Payment System Data
+      (RBI/2017-18/153, dated 06 April 2018) ("Payment Data Localisation
+      Circular");
+
+  (g) CERT-In Directions under Section 70B of the IT Act, 2000 (dated
+      28 April 2022) regarding reporting of cybersecurity incidents;
+
+  (h) Reserve Bank of India – Digital Lending Guidelines
+      (RBI/2022-23/111, dated 02 September 2022);
+
+  (i) ISO/IEC 27001:2022 Information Security Management Systems – where
+      applicable as a best-practice framework.
+
+================================================================================
+SECTION 1: PURPOSE AND SCOPE
+================================================================================
+
+1.1  Purpose
+
+     1.1.1  FinTech Lending Solutions Private Limited ("the Company") is
+            committed to the responsible collection, processing, storage, and
+            protection of personal data of its customers, employees, service
+            providers, and other individuals ("Data Principals") in accordance
+            with applicable law and the Company's commitment to data ethics.
+
+     1.1.2  This Data Privacy and Protection Policy ("Policy") establishes:
+
+            (a) The principles governing the Company's data processing
+                activities;
+            (b) The rights of Data Principals and the Company's obligations as
+                a Data Fiduciary under the DPDP Act, 2023;
+            (c) Technical and organisational measures to ensure the security,
+                integrity, and confidentiality of personal data;
+            (d) Procedures for consent management, data subject rights, breach
+                notification, and cross-border data transfers.
+
+1.2  Scope
+
+     1.2.1  This Policy applies to:
+
+            (a) All personal data processed by the Company in digital or
+                physical form, relating to customers (borrowers, applicants),
+                employees, directors, service provider personnel, and any
+                other identifiable individuals;
+            (b) All departments, functions, and employees of the Company;
+            (c) All third-party processors, Lending Service Providers,
+                technology vendors, and contractors who process personal data
+                on behalf of the Company;
+            (d) All systems, applications, databases, and infrastructure owned
+                or operated by the Company, including cloud environments.
+
+     1.2.2  Special categories of personal data (including financial data,
+            health data, biometric data used for KYC) shall be subject to
+            enhanced protection requirements set out in this Policy.
+
+================================================================================
+SECTION 2: DATA COLLECTION PRINCIPLES
+================================================================================
+
+2.1  Lawfulness and Transparency
+
+     2.1.1  The Company shall collect and process personal data only on lawful
+            grounds, which include:
+
+            (a) Consent of the Data Principal;
+            (b) Performance of a contract (e.g., loan agreement) with the
+                Data Principal;
+            (c) Compliance with a legal obligation;
+            (d) Protection of vital interests;
+            (e) Legitimate interests of the Company, where not overridden by
+                the rights of the Data Principal.
+
+     2.1.2  The Company shall provide clear, accessible privacy notices to
+            Data Principals at the point of data collection, explaining the
+            purposes of processing, the categories of data collected, and the
+            rights available to Data Principals.
+
+2.2  Data Minimisation
+
+     2.2.1  The Company shall collect only the minimum personal data necessary
+            for the specified, explicit, and legitimate purpose for which it
+            is collected. The following guiding principles apply:
+
+            (a) Only data elements that are directly necessary for credit
+                assessment, KYC compliance, loan servicing, or regulatory
+                reporting shall be collected;
+            (b) Collection of data that is excessive, speculative, or not
+                related to the stated purpose is prohibited;
+            (c) Data collection practices shall be reviewed semi-annually by
+                the Data Protection Officer to ensure continued adherence to
+                the minimisation principle.
+
+     2.2.2  The Company shall not collect the following categories of data
+            unless specifically required for regulatory compliance and
+            explicitly consented to by the Data Principal:
+
+            (a) Caste, religion, or racial origin;
+            (b) Political opinions or affiliations;
+            (c) Trade union membership;
+            (d) Genetic or biometric data (except for KYC/V-CIP as required
+                by RBI regulations);
+            (e) Sexual orientation or gender identity;
+            (f) Criminal convictions or offences (except for fraud prevention
+                with appropriate legal basis).
+
+2.3  Purpose Limitation
+
+     2.3.1  Personal data collected for one purpose shall not be processed for
+            an incompatible purpose without fresh consent from the Data
+            Principal.
+
+     2.3.2  The purposes of data processing shall be documented in the
+            Company's Data Processing Register, maintained by the Data
+            Protection Officer.
+
+     2.3.3  Secondary use of data for product development, analytics, or
+            marketing shall be permissible only if:
+
+            (a) The Data Principal has provided explicit consent for such
+                secondary use; or
+            (b) The data is anonymised/pseudonymised such that re-
+                identification is not reasonably possible; or
+            (c) Such use is permitted by law.
+
+2.4  Data Accuracy
+
+     2.4.1  The Company shall take reasonable steps to ensure that personal
+            data held is accurate, complete, and up-to-date.
+
+     2.4.2  Customers shall be provided with mechanisms to review and update
+            their personal data through the Company's digital platform and
+            customer service channels.
+
+================================================================================
+SECTION 3: CONSENT MANAGEMENT
+================================================================================
+
+3.1  Requirements for Valid Consent
+
+     3.1.1  Where the legal basis for processing is consent, the Company shall
+            ensure that consent obtained from Data Principals meets all of
+            the following requirements:
+
+            (a) FREE   : Consent must be given voluntarily and without any
+                         compulsion, undue influence, or deception. Access to
+                         core services must not be made conditional upon
+                         consent for non-essential data processing;
+
+            (b) SPECIFIC: Consent must be obtained for specific, identified
+                         purposes and must not be bundled in a single blanket
+                         consent for multiple unrelated purposes;
+
+            (c) INFORMED: The Data Principal must be provided with sufficient
+                          information about the data being collected, the
+                          purpose of processing, third parties with whom data
+                          will be shared, and the Data Principal's rights,
+                          before consent is sought;
+
+            (d) UNAMBIGUOUS: Consent must be obtained through a clear,
+                             affirmative action (e.g., checking a box, clicking
+                             an explicit consent button). Pre-ticked boxes,
+                             silence, or inactivity shall not constitute consent.
+
+     3.1.2  The Company shall maintain a time-stamped and auditable record of
+            consent for each Data Principal, including the version of the
+            privacy notice in force at the time of consent.
+
+3.2  Consent Withdrawal
+
+     3.2.1  Data Principals shall have the right to withdraw their consent for
+            processing at any time. The process for withdrawal of consent shall
+            be as easy and accessible as the process for granting consent.
+
+     3.2.2  Requests for consent withdrawal shall be processed within
+            seventy-two (72) hours of receipt. Upon withdrawal:
+
+            (a) Processing activities based solely on consent shall cease
+                immediately;
+            (b) The Company shall inform all third-party processors of the
+                withdrawal and instruct them to cease processing;
+            (c) Data shall be deleted unless retention is required for another
+                lawful purpose (e.g., legal obligation, contractual necessity).
+
+     3.2.3  The withdrawal of consent shall not affect the lawfulness of
+            processing based on consent before its withdrawal.
+
+     3.2.4  The Company shall notify the Data Principal within seventy-two (72)
+            hours of processing the consent withdrawal request, confirming the
+            actions taken.
+
+3.3  Consent for Minors
+
+     3.3.1  The Company does not knowingly collect personal data of individuals
+            below eighteen (18) years of age without verifiable parental or
+            guardian consent. The Company's credit products are not offered to
+            individuals below the age of majority as required by applicable law.
+
+================================================================================
+SECTION 4: DATA STORAGE AND RETENTION
+================================================================================
+
+4.1  Data Localisation
+
+     4.1.1  In accordance with the RBI Payment Data Localisation Circular
+            (RBI/2017-18/153) and the RBI IT Governance Master Direction,
+            the following data shall be stored exclusively on servers and
+            infrastructure located within the territory of India:
+
+            (a) All payment system data, including full end-to-end transaction
+                details (i.e., customer data, payment sensitive data, payment
+                credentials, and transaction/processing data) as defined in the
+                RBI circular;
+            (b) KYC data and identity documents;
+            (c) Loan account data and credit information;
+            (d) Any other data subject to RBI data localisation requirements.
+
+     4.1.2  The Company shall ensure that its cloud service providers and
+            third-party processors maintain and can demonstrate compliance with
+            data localisation requirements, including the ability to produce
+            data from Indian servers for regulatory inspection.
+
+4.2  Retention Schedule
+
+     4.2.1  Personal data shall be retained only for as long as necessary for
+            the purpose for which it was collected, or as required by applicable
+            law, whichever is longer. The following minimum retention periods
+            apply:
+
+     -----------------------------------------------------------------------
+     Data Category                   Retention Period      Legal Basis
+     -----------------------------------------------------------------------
+     Payment transaction data        10 years from date    RBI Payment Data
+     (complete end-to-end records)   of transaction        Localisation; PMLA
+
+     KYC documents (Aadhaar,         5 years from the      RBI KYC Master
+     PAN, V-CIP recordings,          date of closure of    Direction; PMLA
+     address proof, photographs)     the account or        Rules 2005
+                                     cessation of
+                                     relationship
+
+     Loan agreements and account     7 years from date     Indian Limitation
+     statements                      of loan closure       Act, 1963; PMLA
+
+     Credit bureau data and          5 years from date     CIC Act, 2005
+     credit assessment records       of loan closure
+
+     Grievance and complaint         3 years from date     RBI guidelines
+     records                         of resolution
+
+     Employee HR records             7 years from date     Labour laws
+                                     of cessation
+
+     Consent records                 Life of consent +     DPDP Act, 2023
+                                     3 years thereafter
+
+     Marketing data (where           Until withdrawn or    DPDP Act, 2023
+     consent-based)                  2 years, whichever
+                                     is earlier
+     -----------------------------------------------------------------------
+
+     4.2.2  Upon expiry of the retention period, personal data shall be
+            securely deleted or anonymised in accordance with the Data
+            Deletion Procedure (FLS/PROC/ISC/2024/005).
+
+4.3  Encryption Standards
+
+     4.3.1  All personal data at rest shall be encrypted using Advanced
+            Encryption Standard with a minimum key length of 256 bits
+            (AES-256).
+
+     4.3.2  All personal data in transit shall be encrypted using TLS 1.2 or
+            higher (TLS 1.3 preferred). Unencrypted transmission of personal
+            data over public networks is strictly prohibited.
+
+     4.3.3  Encryption keys shall be managed in accordance with the Company's
+            Key Management Policy (FLS/POL/ISC/2024/004):
+
+            (a) Encryption keys shall be stored separately from the data they
+                protect;
+            (b) Key rotation shall occur at least annually, or upon suspected
+                compromise;
+            (c) Hardware Security Modules (HSMs) shall be used for the
+                management of critical encryption keys.
+
+     4.3.4  Payment card data (where processed) shall comply with PCI-DSS
+            standards in addition to the encryption requirements above.
+
+================================================================================
+SECTION 5: DATA ACCESS CONTROLS
+================================================================================
+
+5.1  Role-Based Access Control (RBAC)
+
+     5.1.1  Access to personal data shall be governed by a Role-Based Access
+            Control (RBAC) framework. Access rights shall be granted based on
+            the principle of least privilege – employees shall be granted only
+            the minimum level of access required to perform their job functions.
+
+     5.1.2  Access roles shall be defined, documented, and maintained in the
+            Company's Access Control Matrix, reviewed quarterly by the CISO.
+
+     5.1.3  All access to personal data shall be logged with user identity,
+            timestamp, and the action performed (read/write/delete). Access
+            logs shall be retained for a minimum of three (3) years.
+
+5.2  Multi-Factor Authentication (MFA)
+
+     5.2.1  Multi-Factor Authentication (MFA) shall be mandatory for:
+
+            (a) All employee access to the Company's core lending systems,
+                customer data repositories, and loan management systems;
+            (b) All administrative access to cloud infrastructure, databases,
+                and network systems;
+            (c) All privileged access accounts (administrators, DBAs, DevOps);
+            (d) Remote access (VPN) to the Company's internal network.
+
+     5.2.2  MFA shall require at least two distinct factors from the following
+            categories: (i) something the user knows (password/PIN); (ii)
+            something the user has (hardware token, authenticator app, OTP);
+            (iii) something the user is (biometric).
+
+     5.2.3  Single-factor authentication is not permitted for any system that
+            stores, processes, or provides access to personal data.
+
+5.3  Privileged Access Management
+
+     5.3.1  Privileged access (administrative/root access to systems and
+            databases) shall be managed through a Privileged Access Management
+            (PAM) solution.
+
+     5.3.2  Privileged sessions shall be recorded and monitored. Privileged
+            access credentials shall be rotated after each use for highly
+            sensitive systems.
+
+5.4  Third-Party Access
+
+     5.4.1  Access by third-party processors, vendors, and contractors to
+            personal data shall be governed by a signed Data Processing
+            Agreement (DPA) that imposes obligations equivalent to those in
+            this Policy.
+
+     5.4.2  Third-party access shall be subject to need-based approval,
+            time-limited access credentials, and regular review.
+
+================================================================================
+SECTION 6: DATA BREACH MANAGEMENT
+================================================================================
+
+6.1  Definition
+
+     6.1.1  A "Data Breach" means any security incident that leads to
+            accidental or unlawful destruction, loss, alteration, unauthorised
+            disclosure of, or access to, personal data processed by the Company.
+
+     6.1.2  A "Notifiable Breach" means any Data Breach that is likely to
+            result in harm to the rights and interests of Data Principals, or
+            which meets the reporting thresholds prescribed by CERT-In and/or
+            the Data Protection Board under the DPDP Act.
+
+6.2  CERT-In Reporting
+
+     6.2.1  In accordance with the CERT-In Directions (dated 28 April 2022)
+            issued under Section 70B(6) of the IT Act, 2000, the Company shall
+            report the following categories of cybersecurity incidents to
+            CERT-In within six (6) hours of detection or being brought to
+            notice, regardless of the day or time:
+
+            (a) Targeted scanning/probing of critical networks/systems;
+            (b) Compromise of critical systems/information;
+            (c) Unauthorised access to IT systems/data;
+            (d) Defacement of websites or intrusion into websites and
+                unauthorised changes (including posting of offensive content);
+            (e) Attacks on servers (database, mail, DNS) and network
+                infrastructure devices (routers, switches);
+            (f) Identity theft, spoofing and phishing attacks;
+            (g) Denial of Service (DoS) and Distributed Denial of Service
+                (DDoS) attacks;
+            (h) Attacks on critical infrastructure, SCADA, or operational
+                technology systems;
+            (i) Attacks on Internet of Things (IoT) devices and associated
+                infrastructure;
+            (j) Incidents affecting digital payment systems;
+            (k) Data breaches or leakage of sensitive data;
+            (l) Ransomware attacks.
+
+     6.2.2  Reports to CERT-In shall be submitted via the CERT-In Incident
+            Reporting portal (https://incident.cert-in.org.in/) and shall
+            include the information prescribed in the CERT-In Directions.
+
+6.3  Notification to Data Principals
+
+     6.3.1  In the event of a Data Breach that is likely to result in high
+            risk to the rights and freedoms of affected Data Principals, the
+            Company shall notify the affected Data Principals within
+            seventy-two (72) hours of the Company becoming aware of the
+            breach, subject to any restriction required by law enforcement
+            authorities.
+
+     6.3.2  Notification to Data Principals shall include:
+
+            (a) Nature of the Data Breach and categories of personal data
+                involved;
+            (b) Approximate number of Data Principals affected;
+            (c) Name and contact details of the Data Protection Officer;
+            (d) Description of the likely consequences of the breach;
+            (e) Measures taken or proposed to address the breach and mitigate
+                its effects;
+            (f) Steps that Data Principals can take to protect themselves.
+
+     6.3.3  Notification shall be provided through the most effective available
+            means (email, SMS, in-app notification, or registered post as
+            appropriate) and shall be in plain, accessible language.
+
+6.4  Internal Breach Response
+
+     6.4.1  Upon detection of a suspected or confirmed Data Breach, the
+            following response procedure shall be activated:
+
+            Time 0       : Detection – Employee reports suspected breach to
+                           IT Security Helpdesk and immediate supervisor.
+            Within 1 hr  : Triage – Incident Response Team convened; initial
+                           assessment of scope and severity.
+            Within 2 hrs : Containment – Immediate steps taken to contain the
+                           breach (isolate affected systems, revoke credentials).
+            Within 6 hrs : CERT-In notification (if incident meets reporting
+                           threshold).
+            Within 24 hrs: RBI notification (if the breach involves payment
+                           data or customer financial data) per RBI reporting
+                           requirements.
+            Within 72 hrs: Data Principal notification (where required per
+                           Section 6.3).
+            Within 30 days: Root Cause Analysis completed and remediation plan
+                            implemented.
+
+6.5  Documentation and Post-Incident Review
+
+     6.5.1  All Data Breaches (whether notifiable or not) shall be documented
+            in the Company's Incident Register, including details of the breach,
+            its effects, and remediation actions.
+
+     6.5.2  A post-incident review shall be conducted within thirty (30) days
+            of every Notifiable Breach to identify root causes and implement
+            preventive measures.
+
+================================================================================
+SECTION 7: DATA PRINCIPAL RIGHTS
+================================================================================
+
+7.1  Rights Under the DPDP Act, 2023
+
+     7.1.1  The Company shall facilitate the exercise of the following rights
+            by Data Principals in respect of their personal data:
+
+            (a) Right to Access    : The right to obtain confirmation of
+                                     processing and access to personal data
+                                     held by the Company;
+
+            (b) Right to Correction: The right to correction of inaccurate
+                                     or incomplete personal data;
+
+            (c) Right to Erasure   : The right to erasure of personal data
+                                     where the purpose for which it was
+                                     collected has been fulfilled and retention
+                                     is not required by law;
+
+            (d) Right to Grievance : The right to readily available means to
+                                     register a grievance with the Company's
+                                     Data Protection Officer;
+
+            (e) Right to Nominate  : The right to nominate another individual
+                                     to exercise rights in the event of death
+                                     or incapacity.
+
+     7.1.2  Requests to exercise data rights shall be submitted to the Data
+            Protection Officer at: dpo@fintechlending.in or through the
+            privacy portal on the Company's website/application.
+
+     7.1.3  The Company shall acknowledge data rights requests within twenty-
+            four (24) hours and respond within thirty (30) days (extendable
+            by a further thirty (30) days for complex requests, with notice
+            to the Data Principal).
+
+================================================================================
+SECTION 8: CROSS-BORDER DATA TRANSFER
+================================================================================
+
+8.1  General Prohibition
+
+     8.1.1  Transfer of personal data outside the territory of India is
+            generally prohibited, except as provided in Sections 8.2 and 8.3
+            below.
+
+     8.1.2  Payment system data and data subject to RBI localisation
+            requirements (Section 4.1) shall not be transferred outside India
+            under any circumstances.
+
+8.2  Permitted Transfers
+
+     8.2.1  Transfer of personal data (other than data subject to absolute
+            localisation requirements) outside India is permissible only to
+            countries notified by the Central Government under Section 16 of
+            the DPDP Act, 2023 as countries to which transfer is permitted.
+
+     8.2.2  Pending notification by the Central Government, the Company shall
+            not transfer any personal data outside India without Board approval
+            and explicit prior informed consent from each affected Data
+            Principal.
+
+8.3  Contractual Safeguards
+
+     8.3.1  Where cross-border transfer is permissible, it shall be subject to
+            a data transfer agreement imposing data protection standards
+            equivalent to those applicable in India, including:
+
+            (a) Security measures equivalent to AES-256 and TLS 1.2+;
+            (b) Restrictions on onward transfer;
+            (c) Audit rights for the Company;
+            (d) Notification obligations in case of breach;
+            (e) Data retention and deletion obligations.
+
+================================================================================
+SECTION 9: THIRD-PARTY PROCESSOR MANAGEMENT
+================================================================================
+
+9.1  The Company shall ensure that all third-party processors engaged to
+     process personal data on its behalf:
+
+     (a) Enter into a written Data Processing Agreement (DPA) prior to the
+         commencement of data processing;
+     (b) Process personal data only on documented instructions from the Company;
+     (c) Implement technical and organisational security measures commensurate
+         with the sensitivity of data processed;
+     (d) Do not engage sub-processors without prior written consent from the
+         Company;
+     (e) Assist the Company in responding to Data Principal rights requests;
+     (f) Return or delete all personal data upon termination of the engagement.
+
+9.2  The Company's Vendor Due Diligence process shall include an assessment of
+     the privacy and security practices of all vendors who process personal data
+     before engagement and annually thereafter.
+
+================================================================================
+SECTION 10: PRIVACY BY DESIGN AND DEFAULT
+================================================================================
+
+10.1  The Company shall embed privacy principles into the design and
+      development of all new products, services, and systems that involve
+      personal data processing, including:
+
+      (a) Conducting a Data Protection Impact Assessment (DPIA) for all new
+          high-risk processing activities;
+      (b) Implementing the most privacy-friendly settings by default;
+      (c) Ensuring that only data necessary for the specific purpose is
+          processed by default.
+
+================================================================================
+SECTION 11: TRAINING AND AWARENESS
+================================================================================
+
+11.1  All employees shall complete mandatory data privacy and information
+      security awareness training:
+
+      (a) At induction (within thirty (30) days of joining); and
+      (b) Annually thereafter.
+
+11.2  Personnel handling sensitive personal data shall undergo role-specific
+      advanced privacy training at least once per year.
+
+================================================================================
+SECTION 12: POLICY GOVERNANCE AND REVIEW
+================================================================================
+
+12.1  This Policy shall be reviewed at least annually by the Information
+      Security Committee, or upon any material change in applicable law.
+
+12.2  Material changes shall be approved by the Board of Directors.
+
+12.3  The Data Protection Officer shall be the primary point of contact for
+      regulatory authorities, Data Principals, and internal stakeholders on
+      matters relating to this Policy.
+
+================================================================================
+DOCUMENT CONTROL
+================================================================================
+
+Version   Date            Author                  Change Description
+-------   -----------     --------------------    ----------------------------
+1.0       01-Jun-2019     CISO / Legal            Initial version (IT Act 2000
+                                                  and SPDI Rules compliance)
+1.1       01-Apr-2021     CISO                    Cloud storage controls added
+1.2       01-Jul-2022     CISO / DPO              RBI Digital Lending alignment
+1.3       01-Nov-2022     CISO / CCO              CERT-In directions compliance
+2.0       01-Apr-2024     CISO / DPO / CCO /      Full revision per DPDP Act
+                          Board                   2023 and RBI IT Governance
+                                                  Master Direction 2023
+
+================================================================================
+END OF DOCUMENT – FLS/POL/DPP/2024/002 v2.0
+================================================================================

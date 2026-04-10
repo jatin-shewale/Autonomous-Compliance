@@ -1,7 +1,59 @@
-.venv
-/venv
+# Python
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
-``
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Environment variables
+.env
+.env.local
+
+# ChromaDB persistent store
+chroma_db/
+*.sqlite3
+compliance.db
+
+# Generated reports (keep .gitkeep)
+reports/*.json
+reports/*.md
+!reports/.gitkeep
+docs/
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node / Frontend
+Frontend/node_modules/
+Frontend/dist/
+Frontend/.vite/
+
+# Temp files
+*.tmp
+*.bak
+temp/
+tmp/

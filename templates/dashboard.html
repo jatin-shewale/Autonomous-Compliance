@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Regulatory Intelligence Dashboard</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+                   "Helvetica Neue", Arial, sans-serif;
+      font-size: 14px;
+      line-height: 1.5;
+      background: #f0f2f5;
+      color: #1f2937;
+    }
+
+    a { color: #4361ee; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* ------------------- Header ------------------- */
+    .header {
+      background: #1a1a2e;
+      color: #ffffff;
+      padding: 0 24px;
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+    }
+    .header h1 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo-dot {
+      width: 12px; height: 12px; border-radius: 50%;
+      background: #e94560;
+      box-shadow: 0 0 12px #e94560;
+    }
+    .system-pill {
+      display: flex;
+      gap: 10px;
+      font-size: 12px;
+    }
+    .pill {
+      padding: 4px 10px;
+      border-radius: 12px;
+      background: rgba(255,255,255,0.1);
+    }
+    .pill.ok { background: rgba(34, 197, 94, 0.25); color: #86efac; }
+    .pill.warn { background: rgba(251, 191, 36, 0.25); color: #fcd34d; }
+    .pill.err { background: rgba(239, 68, 68, 0.25); color: #fca5a5; }
+
+    .container { max-width: 1400px; margin: 0 auto; padding: 24px; }
+
+    /* ------------------- Action Panel ------------------- */
+    .action-panel {
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+      padding: 20px 24px;
+      margin-bottom: 20px;
+    }
+    .action-panel h2 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: #111827;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .action-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .btn {
+      border: none;
+      cursor: pointer;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: #ffffff;
+      transition: all 0.15s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .btn:hover:not(:disabled) { transform: translateY(-1px); box-shadow: 0 4px 10px rgba(0,0,0,0.12); }
+    .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+    .btn-primary { background: #4361ee; }
+    .btn-success { background: #2a9d8f; }
+    .btn-warn    { background: #f4a261; }
+    .btn-danger  { background: #e63946; }
+    .btn-ghost   { background: #6b7280; }
+
+    /* ------------------- Task Panel ------------------- */
+    .task-panel {
+      background: #0f172a;
+      color: #e2e8f0;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      padding: 20px 24px;
+      margin-bottom: 20px;
+      font-family: ui-monospace, "SF Mono", Consolas, monospace;
+    }
+    .task-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+    .task-title { font-size: 0.95rem; font-weight: 600; color: #f1f5f9; }
+    .task-meta { font-size: 0.75rem; color: #94a3b8; }
+    .status-badge {
+      padding: 4px 12px;
+      border-radius: 12px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .status-idle { background: #475569; color: #cbd5e1; }
+    .status-running {
+      background: #4361ee; color: #ffffff;
+      animation: pulse 1.5s ease-in-out infinite;
+    }
+    .status-completed { background: #2a9d8f; color: #ffffff; }
+    .status-failed { background: #e63946; color: #ffffff; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.55; } }
+
+    .log-viewer {
+      background: #020617;
+      border: 1px solid #1e293b;
+      border-radius: 6px;
+      padding: 12px;
+      height: 260px;
+      overflow-y: auto;
+      font-size: 0.75rem;
+      line-height: 1.55;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+    .log-viewer .log-line { color: #cbd5e1; }
+    .log-viewer .log-line.error { color: #fca5a5; }
+    .log-viewer .log-line.warn { color: #fcd34d; }
+    .log-viewer .log-empty { color: #64748b; font-style: italic; }
+
+    /* ------------------- Stats Grid ------------------- */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+    .stat-card {
+      background: #ffffff;
+      padding: 18px 20px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+      border-top: 3px solid #4361ee;
+    }
+    .stat-card.rbi    { border-top-color: #3b82f6; }
+    .stat-card.sebi   { border-top-color: #10b981; }
+    .stat-card.mca    { border-top-color: #f59e0b; }
+    .stat-card.reports { border-top-color: #8b5cf6; }
+    .stat-card.processed { border-top-color: #2a9d8f; }
+    .stat-label { font-size: 0.7rem; color: #6b7280; text-transform: uppercase; letter-spacing: 0.5px; }
+    .stat-value { font-size: 1.9rem; font-weight: 700; color: #111827; margin-top: 4px; }
+
+    /* ------------------- Tables ------------------- */
+    .section {
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+      margin-bottom: 20px;
+      overflow: hidden;
+    }
+    .section-header {
+      padding: 16px 20px;
+      background: #f9fafb;
+      border-bottom: 1px solid #e5e7eb;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: #111827;
+    }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { padding: 12px 16px; text-align: left; font-size: 0.8rem; border-bottom: 1px solid #f3f4f6; }
+    th { background: #f9fafb; color: #6b7280; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; font-size: 0.7rem; }
+    tr:hover td { background: #f9fafb; }
+    td.truncate { max-width: 400px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+    /* ------------------- Badges ------------------- */
+    .badge {
+      padding: 3px 10px;
+      border-radius: 12px;
+      font-size: 0.7rem;
+      font-weight: 600;
+      display: inline-block;
+    }
+    .badge-rbi { background: #dbeafe; color: #1e40af; }
+    .badge-sebi { background: #dcfce7; color: #166534; }
+    .badge-mca { background: #fef3c7; color: #92400e; }
+    .badge-processed { background: #dcfce7; color: #166534; }
+    .badge-pending { background: #fef3c7; color: #92400e; }
+    .badge-critical { background: #fee2e2; color: #991b1b; }
+    .badge-none { background: #f3f4f6; color: #6b7280; }
+
+    .empty {
+      padding: 40px;
+      text-align: center;
+      color: #9ca3af;
+      font-style: italic;
+    }
+
+    @media (max-width: 768px) {
+      .action-buttons { flex-direction: column; }
+      .btn { width: 100%; justify-content: center; }
+      .stats-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>
+      <span class="logo-dot"></span>
+      Regulatory Intelligence Dashboard
+    </h1>
+    <div class="system-pill" id="system-pills">
+      <span class="pill" id="pill-ollama">Ollama: checking…</span>
+      <span class="pill" id="pill-docs">Docs: checking…</span>
+    </div>
+  </div>
+
+  <div class="container">
+
+    <!-- Action Panel -->
+    <div class="action-panel">
+      <h2>Pipeline Controls</h2>
+      <div class="action-buttons">
+        <button class="btn btn-primary" id="btn-load-docs" onclick="triggerTask('/load-docs')">
+          Load Internal Documents
+        </button>
+        <button class="btn btn-warn" id="btn-dry-run" onclick="triggerTask('/scan/dry-run')">
+          Run Pipeline (Dry Run)
+        </button>
+        <button class="btn btn-success" id="btn-scan" onclick="triggerTask('/scan')">
+          Run Pipeline (Full)
+        </button>
+        <button class="btn btn-danger" id="btn-reset" onclick="confirmReset()">
+          Reset Tracker DB
+        </button>
+        <button class="btn btn-ghost" id="btn-refresh" onclick="window.location.reload()">
+          Refresh Page
+        </button>
+      </div>
+    </div>
+
+    <!-- Task Panel -->
+    <div class="task-panel">
+      <div class="task-header">
+        <div class="task-title" id="task-title">No task running</div>
+        <div style="display: flex; gap: 12px; align-items: center;">
+          <span class="task-meta" id="task-meta"></span>
+          <span class="status-badge status-idle" id="task-status">idle</span>
+        </div>
+      </div>
+      <div class="log-viewer" id="log-viewer">
+        <div class="log-empty">Trigger a task above to see live logs here.</div>
+      </div>
+    </div>
+
+    <!-- Stats Grid -->
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-label">Total Circulars</div>
+        <div class="stat-value">{{ stats.total }}</div>
+      </div>
+      <div class="stat-card rbi">
+        <div class="stat-label">RBI</div>
+        <div class="stat-value">{{ stats.by_source.get('RBI', 0) }}</div>
+      </div>
+      <div class="stat-card sebi">
+        <div class="stat-label">SEBI</div>
+        <div class="stat-value">{{ stats.by_source.get('SEBI', 0) }}</div>
+      </div>
+      <div class="stat-card mca">
+        <div class="stat-label">MCA</div>
+        <div class="stat-value">{{ stats.by_source.get('MCA', 0) }}</div>
+      </div>
+      <div class="stat-card reports">
+        <div class="stat-label">Reports Generated</div>
+        <div class="stat-value">{{ reports_count }}</div>
+      </div>
+      <div class="stat-card processed">
+        <div class="stat-label">Processed</div>
+        <div class="stat-value">{{ stats.processed }}</div>
+      </div>
+    </div>
+
+    <!-- Recent Circulars -->
+    <div class="section">
+      <div class="section-header">Recent Circulars</div>
+      {% if circulars %}
+      <table>
+        <thead>
+          <tr>
+            <th>Source</th>
+            <th>ID</th>
+            <th>Subject</th>
+            <th>Date Scraped</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for c in circulars %}
+          <tr>
+            <td><span class="badge badge-{{ c.source|lower }}">{{ c.source }}</span></td>
+            <td class="truncate" title="{{ c.id }}">{{ c.id[:30] }}{% if c.id|length > 30 %}…{% endif %}</td>
+            <td class="truncate" title="{{ c.subject }}">{{ c.subject[:80] }}{% if c.subject|length > 80 %}…{% endif %}</td>
+            <td>{{ c.date_scraped[:10] if c.date_scraped else 'N/A' }}</td>
+            <td>
+              {% if c.processed %}
+                <span class="badge badge-processed">Processed</span>
+              {% else %}
+                <span class="badge badge-pending">Pending</span>
+              {% endif %}
+            </td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+      {% else %}
+      <div class="empty">No circulars tracked yet. Click "Run Pipeline" to start.</div>
+      {% endif %}
+    </div>
+
+    <!-- Recent Reports -->
+    <div class="section">
+      <div class="section-header">Recent Reports</div>
+      {% if reports %}
+      <table>
+        <thead>
+          <tr>
+            <th>Title</th>
+            <th>Source</th>
+            <th>Generated</th>
+            <th>Changes</th>
+            <th>Critical</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for r in reports %}
+          <tr>
+            <td class="truncate" title="{{ r.title }}">{{ r.title[:60] }}{% if r.title|length > 60 %}…{% endif %}</td>
+            <td><span class="badge badge-{{ r.source|lower }}">{{ r.source }}</span></td>
+            <td>{{ r.generated_at[:10] if r.generated_at else 'N/A' }}</td>
+            <td>{{ r.executive_summary.total_changes if r.executive_summary else 0 }}</td>
+            <td>
+              {% set crit = r.executive_summary.critical_impacts if r.executive_summary else 0 %}
+              {% if crit > 0 %}
+                <span class="badge badge-critical">{{ crit }} critical</span>
+              {% else %}
+                <span class="badge badge-none">None</span>
+              {% endif %}
+            </td>
+            <td><a href="/reports/{{ r._filename }}" target="_blank">View JSON</a></td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+      {% else %}
+      <div class="empty">No reports generated yet. Run the full pipeline to create reports.</div>
+      {% endif %}
+    </div>
+
+  </div>
+
+  <script>
+    // ---------------- Task trigger ----------------
+    let pollInterval = null;
+    let lastStatus = "idle";
+
+    const buttons = [
+      "btn-load-docs",
+      "btn-dry-run",
+      "btn-scan",
+      "btn-reset",
+    ];
+
+    function setButtonsDisabled(disabled) {
+      buttons.forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.disabled = disabled;
+      });
+    }
+
+    async function triggerTask(endpoint) {
+      setButtonsDisabled(true);
+      try {
+        const resp = await fetch(endpoint, { method: "POST" });
+        const data = await resp.json();
+        if (!data.ok && resp.status !== 200) {
+          alert(data.message || "Failed to start task.");
+          setButtonsDisabled(false);
+          return;
+        }
+        // Start polling for status
+        startPolling();
+      } catch (err) {
+        alert("Error: " + err.message);
+        setButtonsDisabled(false);
+      }
+    }
+
+    function confirmReset() {
+      if (confirm("Reset the tracker DB? This will treat all circulars as new on the next scan.")) {
+        triggerTask("/reset-db");
+      }
+    }
+
+    function startPolling() {
+      if (pollInterval) return;
+      updateStatus();
+      pollInterval = setInterval(updateStatus, 2000);
+    }
+
+    function stopPolling() {
+      if (pollInterval) {
+        clearInterval(pollInterval);
+        pollInterval = null;
+      }
+    }
+
+    async function updateStatus() {
+      try {
+        const resp = await fetch("/api/task-status");
+        const data = await resp.json();
+        renderStatus(data);
+
+        if (data.status === "completed" || data.status === "failed") {
+          stopPolling();
+          setButtonsDisabled(false);
+          // Auto-reload stats after a brief delay so the user sees the final state
+          if (data.status === "completed" && lastStatus === "running") {
+            setTimeout(() => {
+              // Fetch fresh stats without full reload (preserves log view)
+              refreshStatsOnly();
+            }, 1500);
+          }
+          lastStatus = data.status;
+        } else if (data.status === "running") {
+          setButtonsDisabled(true);
+          lastStatus = "running";
+        }
+      } catch (err) {
+        console.error("Status poll failed:", err);
+      }
+    }
+
+    function renderStatus(data) {
+      const statusEl = document.getElementById("task-status");
+      const titleEl = document.getElementById("task-title");
+      const metaEl = document.getElementById("task-meta");
+      const logEl = document.getElementById("log-viewer");
+
+      statusEl.textContent = data.status;
+      statusEl.className = "status-badge status-" + data.status;
+
+      titleEl.textContent = data.task_name || "No task running";
+
+      // Elapsed time
+      if (data.started_at) {
+        const start = new Date(data.started_at);
+        const end = data.finished_at ? new Date(data.finished_at) : new Date();
+        const elapsed = Math.floor((end - start) / 1000);
+        metaEl.textContent = `${formatTime(elapsed)} elapsed`;
+      } else {
+        metaEl.textContent = "";
+      }
+
+      // Logs
+      if (!data.log || data.log.length === 0) {
+        logEl.innerHTML = '<div class="log-empty">Waiting for output…</div>';
+      } else {
+        logEl.innerHTML = data.log.map(line => {
+          const cls = classifyLog(line);
+          return `<div class="log-line ${cls}">${escapeHtml(line)}</div>`;
+        }).join("");
+        // Auto-scroll to bottom
+        logEl.scrollTop = logEl.scrollHeight;
+      }
+    }
+
+    function classifyLog(line) {
+      const lower = line.toLowerCase();
+      if (lower.includes("error") || lower.includes("failed") || lower.includes("traceback")) return "error";
+      if (lower.includes("warn") || lower.includes("warning")) return "warn";
+      return "";
+    }
+
+    function formatTime(seconds) {
+      if (seconds < 60) return `${seconds}s`;
+      const mins = Math.floor(seconds / 60);
+      const secs = seconds % 60;
+      return `${mins}m ${secs}s`;
+    }
+
+    function escapeHtml(str) {
+      const div = document.createElement("div");
+      div.textContent = str;
+      return div.innerHTML;
+    }
+
+    async function refreshStatsOnly() {
+      try {
+        // Fetch updated stats via API and update the DOM
+        const resp = await fetch("/api/stats");
+        const stats = await resp.json();
+        const cards = document.querySelectorAll(".stat-value");
+        if (cards.length >= 6) {
+          cards[0].textContent = stats.total_circulars;
+          cards[1].textContent = stats.by_source.RBI || 0;
+          cards[2].textContent = stats.by_source.SEBI || 0;
+          cards[3].textContent = stats.by_source.MCA || 0;
+          cards[4].textContent = stats.total_reports;
+          cards[5].textContent = stats.processed;
+        }
+      } catch (err) {
+        console.error("Stats refresh failed:", err);
+      }
+    }
+
+    // ---------------- System info pills ----------------
+    async function updateSystemPills() {
+      try {
+        const resp = await fetch("/api/system-info");
+        const info = await resp.json();
+
+        const ollamaPill = document.getElementById("pill-ollama");
+        if (info.ollama_status === "online") {
+          if (info.ollama_model_available) {
+            ollamaPill.textContent = "Ollama: online ✓";
+            ollamaPill.className = "pill ok";
+          } else {
+            ollamaPill.textContent = "Ollama: model missing";
+            ollamaPill.className = "pill warn";
+          }
+        } else {
+          ollamaPill.textContent = "Ollama: offline";
+          ollamaPill.className = "pill err";
+        }
+
+        const docsPill = document.getElementById("pill-docs");
+        if (info.internal_docs_loaded > 0) {
+          docsPill.textContent = `Docs: ${info.internal_docs_loaded} chunks ✓`;
+          docsPill.className = "pill ok";
+        } else {
+          docsPill.textContent = "Docs: not loaded";
+          docsPill.className = "pill warn";
+        }
+      } catch (err) {
+        console.error("System info fetch failed:", err);
+      }
+    }
+
+    // ---------------- Init ----------------
+    updateSystemPills();
+    updateStatus();  // Show current task state on page load
+
+    // If a task is already running when page loads, start polling
+    setTimeout(() => {
+      if (lastStatus === "running") startPolling();
+    }, 500);
+
+    // Refresh system pills every 10 seconds
+    setInterval(updateSystemPills, 10000);
+  </script>
+</body>
+</html>
